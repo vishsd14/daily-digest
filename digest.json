@@ -1,67 +1,67 @@
 {
-  "date": "2026-11-28",
-  "generated_at": "2026-11-28T12:09:17.297965+00:00",
+  "date": "2026-11-29",
+  "generated_at": "2026-11-29T12:22:28.026350+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "Google November Core Update Complete, December Core Update Preannounced",
-        "url": "https://www.seroundtable.com/video-11-2273-2026-42627.html",
-        "source": "Search Engine Roundtable",
-        "summary": "The Google November 2026 core update has completed and Google has preannounced a December 2026 core update that is not yet live. Google also launched a new search ranking hub covered in the same recap.",
-        "relevance": 5
-      },
-      {
-        "title": "Google Moves 404 Guidance To Search Central, Adds A 410 Crawl Note",
-        "url": "https://www.searchenginejournal.com/google-404-guide-410-crawl-frequency/599287/",
+        "title": "One Core Update Ends, Another Due and A Goodbye SEO Post - SEO Pulse",
+        "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
         "source": "Search Engine Journal",
-        "summary": "Google relocated its 404 guidance into Search Central and clarified that 410 status codes are generally crawled less often than 404s, while both are treated the same for indexing purposes.",
-        "relevance": 4
-      },
-      {
-        "title": "Google On When To Fix 404 Errors and Updates 404 and Sitemaps Docs",
-        "url": "https://www.seroundtable.com/google-404-and-sitemaps-docs-42634.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google updated its troubleshooting crawling errors help document and its sitemap help document, with the most notable change being new guidance on whether to fix 404 errors flagged in Search Console.",
+        "summary": "This week's SEO Pulse covers Google's core updates and ranking feedback, Google-Agent access, WordPress's shrinking market share, and Salesforce's perspective on SEO. The roundup is relevant for enterprise SEO teams monitoring algorithm cadence and platform dependencies.",
         "relevance": 4
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "Know What To Fix Before Scaling AI Agents For AEO In 2027",
-        "url": "https://www.searchenginejournal.com/know-what-to-fix-before-scaling-ai-agents-for-aeo-in-2027/598837/",
-        "source": "Search Engine Journal",
-        "summary": "An upcoming webinar aimed at enterprise teams covers where AI agent programs stall and how to prioritize AEO data, measurement, and investment decisions heading into 2027.",
+        "title": "Google publishes its search ranking principles 23 days before a UK deadline",
+        "url": "https://ppc.land/google-publishes-its-search-ranking-principles-23-days-before-a-uk-deadline/",
+        "source": "web search",
+        "summary": "Google published its search ranking principles ahead of a UK regulatory deadline, a move with potential implications for how enterprise SEOs understand and audit ranking signals. The timing relative to the deadline suggests external compliance pressure as a driver.",
         "relevance": 4
-      },
-      {
-        "title": "Paid Search Has An AI Blind Spot - IAB Blueprint Says A Claim Is Not Credit",
-        "url": "https://www.searchenginejournal.com/paid-search-has-an-ai-blind-spot-iab-blueprint-says-a-claim-is-not-credit/597307/",
-        "source": "Search Engine Journal",
-        "summary": "The IAB has released a blueprint arguing that paid search may be claiming credit for conversions that AI assistants actually influenced, and it outlines four steps to test this attribution gap in Google Ads.",
-        "relevance": 3
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Bing AI Mode Ads Blending More With Organic Results",
-        "url": "https://www.seroundtable.com/bing-ai-mode-ads-differentiate-42625.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Microsoft Advertising is making it increasingly difficult to distinguish paid ads from organic results within Bing AI Mode, continuing a longstanding pattern of ad-organic blending now extending into AI and Copilot Search surfaces.",
-        "relevance": 4
+        "title": "Does Ranking Still Earn the AI Citation? A UK Study of 7,836 AI Overview Citations",
+        "url": "https://www.lucatagliaferro.com/does-ranking-still-earn-the-ai-citation/",
+        "source": "web search",
+        "summary": "A UK-based study analyzed 7,836 AI Overview citations to examine the relationship between traditional search rankings and AI citation selection. The findings are directly actionable for GEO strategy, helping enterprise teams understand whether organic rank translates to AI answer-surface visibility.",
+        "relevance": 5
+      },
+      {
+        "title": "Google expands AI search with access to personal spending data",
+        "url": "https://www.marketingtechnews.net/news/google-ai-search-personalisation/",
+        "source": "web search",
+        "summary": "Google is expanding its AI search capabilities to incorporate personal spending data, signaling a move toward deeper personalization in AI-driven search results. This shift has implications for how enterprise travel and retail brands think about intent signals and AI answer-surface targeting.",
+        "relevance": 5
+      },
+      {
+        "title": "Google's Expansion Of Personal Intelligence Will Change SEO",
+        "url": "https://www.searchenginejournal.com/googles-expansion-of-personal-intelligence-will-change-seo/598724/",
+        "source": "Search Engine Journal",
+        "summary": "Search Engine Journal covers how Google's push into personal intelligence features is expected to reshape SEO strategy, moving results toward individualized signals. Enterprise SEOs in travel and other high-intent verticals need to anticipate how personalized AI surfaces will affect content visibility.",
+        "relevance": 5
       },
       {
         "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini and Google AI",
         "url": "https://llmpulse.ai/data-studies/top-cited-domains",
         "source": "web search",
-        "summary": "This data study examines which domains are most frequently cited by major AI search platforms including ChatGPT, Perplexity, Gemini, and Google AI, offering a reference point for GEO competitive analysis.",
+        "summary": "LLM Pulse compiled a cross-platform study identifying which domains receive the most citations across major AI search engines including ChatGPT, Perplexity, Gemini, and Google AI. Enterprise teams can use this to benchmark their domain's AI citation footprint against competitors.",
+        "relevance": 5
+      },
+      {
+        "title": "November 2026 Google Webmaster Report: Spam Update Done, AI Overviews, Help Docs, Local and Earnings",
+        "url": "https://www.seroundtable.com/november-2026-google-webmaster-report-42431.html",
+        "source": "web search",
+        "summary": "The November 2026 Google Webmaster Report from Search Engine Roundtable covers the completion of a spam update, developments in AI Overviews, updated help documentation, and local search changes. It serves as a consolidated reference for enterprise SEOs tracking algorithm and product changes in a single month.",
         "relevance": 4
       },
       {
-        "title": "Copilot Has Ads From Microsoft Advertising",
-        "url": "https://www.seroundtable.com/microsoft-advertising-ads-in-copilot-42629.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Microsoft is serving ads powered by Microsoft Advertising inside Copilot responses, signaling that AI answer surfaces are now active commercial environments that intersect with organic visibility strategy.",
-        "relevance": 3
+        "title": "GEO news, analysis, and trends - Search Engine Land",
+        "url": "https://searchengineland.com/library/ai-seo/generative-engine-optimization",
+        "source": "web search",
+        "summary": "Search Engine Land's dedicated GEO library aggregates ongoing news, analysis, and trend coverage around generative engine optimization. It is a reliable enterprise-grade reference hub for staying current on AI answer-surface strategy.",
+        "relevance": 4
       }
     ]
   }
