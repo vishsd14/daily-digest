@@ -1,66 +1,81 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T12:22:28.026350+00:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T14:12:39.510247+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "One Core Update Ends, Another Due and A Goodbye SEO Post - SEO Pulse",
-        "url": "https://www.searchenginejournal.com/seo-pulse-core-updates-ranking-feedback-google-agent-wordpress/599171/",
-        "source": "Search Engine Journal",
-        "summary": "This week's SEO Pulse covers Google's core updates and ranking feedback, Google-Agent access, WordPress's shrinking market share, and Salesforce's perspective on SEO. The roundup is relevant for enterprise SEO teams monitoring algorithm cadence and platform dependencies.",
-        "relevance": 4
+        "title": "Report: Googlebot Can Render Up To 249 Files Per Page",
+        "url": "https://www.seroundtable.com/googlebot-250-files-per-page-42633.html",
+        "source": "Search Engine Roundtable",
+        "summary": "A new report by Franz Enzenhofer states that Googlebot loads at most 249 page resources per render, covering stylesheets, scripts, images, fonts, and API calls, with HTML not counted toward this limit. Enterprise sites with heavy resource dependencies should audit page resource counts against this ceiling.",
+        "relevance": 5
+      },
+      {
+        "title": "Google Search Ranking Volatility - The Calm Before The Storm",
+        "url": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Following the completed rollout of the November 2026 core update, Google has pre-announced a December 2026 core update and released new search ranking documentation covering AI ranking and linking signals. The piece flags heightened uncertainty in the SEO community about the scale of the upcoming update.",
+        "relevance": 5
+      },
+      {
+        "title": "Click Data Coming To Google Search Console Generative AI Report",
+        "url": "https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Google plans to add click data to the Search Console Generative AI features report within coming weeks, reportedly rolling out first under NDA before broader access. This will give SEO teams a direct signal for measuring organic performance within AI-surfaced results.",
+        "relevance": 5
+      },
+      {
+        "title": "Reddit Continues To Decline In Google & Stock Price",
+        "url": "https://www.seroundtable.com/reddit-continues-to-decline-42637.html",
+        "source": "Search Engine Roundtable",
+        "snippet": "",
+        "summary": "Reddit is ranking for fewer queries and receiving fewer Google Search visits, a trend acknowledged by Reddit CEO Steve Huffman on an earnings call, who said the platform is adapting to other traffic sources. This signals a potential shift in how user-generated content forums perform in Google rankings.",
+        "relevance": 3
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "Google publishes its search ranking principles 23 days before a UK deadline",
-        "url": "https://ppc.land/google-publishes-its-search-ranking-principles-23-days-before-a-uk-deadline/",
-        "source": "web search",
-        "summary": "Google published its search ranking principles ahead of a UK regulatory deadline, a move with potential implications for how enterprise SEOs understand and audit ranking signals. The timing relative to the deadline suggests external compliance pressure as a driver.",
+        "title": "Google's New Documentation Shows How AI Search Ranks Web Pages",
+        "url": "https://www.searchenginejournal.com/googles-new-documentation-shows-how-ai-search-ranks-web-pages/599343/",
+        "source": "Search Engine Journal",
+        "summary": "Google has published new documentation explaining how AI Search ranks web pages, offering SEO practitioners direct insight into best practices for visibility within AI-driven results. This is directly relevant to enterprise teams optimizing for AI Overviews and AI Mode.",
+        "relevance": 5
+      },
+      {
+        "title": "AI Shopping Agents Are Starting To Buy: What Websites Need For 2027",
+        "url": "https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/",
+        "source": "Search Engine Journal",
+        "summary": "AI shopping agents are now actively researching, comparing, shortlisting, and beginning to execute purchases, and the article outlines seven steps to prepare websites for agent-driven traffic in 2027. This is particularly relevant for enterprise e-commerce and travel brands whose inventory and pricing are targeted by agentic AI.",
         "relevance": 4
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Does Ranking Still Earn the AI Citation? A UK Study of 7,836 AI Overview Citations",
-        "url": "https://www.lucatagliaferro.com/does-ranking-still-earn-the-ai-citation/",
-        "source": "web search",
-        "summary": "A UK-based study analyzed 7,836 AI Overview citations to examine the relationship between traditional search rankings and AI citation selection. The findings are directly actionable for GEO strategy, helping enterprise teams understand whether organic rank translates to AI answer-surface visibility.",
+        "title": "Report: Google Search To Transform Into Personal Knowledge Agent In 2027",
+        "url": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Internal Google documents from Liz Reid, Google's head of Search, reportedly outline plans to evolve Google Search into a personal knowledge agent by 2027, according to Business Insider. This strategic direction has significant implications for GEO and content visibility planning in enterprise search programs.",
         "relevance": 5
       },
       {
-        "title": "Google expands AI search with access to personal spending data",
-        "url": "https://www.marketingtechnews.net/news/google-ai-search-personalisation/",
-        "source": "web search",
-        "summary": "Google is expanding its AI search capabilities to incorporate personal spending data, signaling a move toward deeper personalization in AI-driven search results. This shift has implications for how enterprise travel and retail brands think about intent signals and AI answer-surface targeting.",
-        "relevance": 5
-      },
-      {
-        "title": "Google's Expansion Of Personal Intelligence Will Change SEO",
-        "url": "https://www.searchenginejournal.com/googles-expansion-of-personal-intelligence-will-change-seo/598724/",
-        "source": "Search Engine Journal",
-        "summary": "Search Engine Journal covers how Google's push into personal intelligence features is expected to reshape SEO strategy, moving results toward individualized signals. Enterprise SEOs in travel and other high-intent verticals need to anticipate how personalized AI surfaces will affect content visibility.",
-        "relevance": 5
-      },
-      {
-        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini and Google AI",
-        "url": "https://llmpulse.ai/data-studies/top-cited-domains",
-        "source": "web search",
-        "summary": "LLM Pulse compiled a cross-platform study identifying which domains receive the most citations across major AI search engines including ChatGPT, Perplexity, Gemini, and Google AI. Enterprise teams can use this to benchmark their domain's AI citation footprint against competitors.",
-        "relevance": 5
-      },
-      {
-        "title": "November 2026 Google Webmaster Report: Spam Update Done, AI Overviews, Help Docs, Local and Earnings",
-        "url": "https://www.seroundtable.com/november-2026-google-webmaster-report-42431.html",
-        "source": "web search",
-        "summary": "The November 2026 Google Webmaster Report from Search Engine Roundtable covers the completion of a spam update, developments in AI Overviews, updated help documentation, and local search changes. It serves as a consolidated reference for enterprise SEOs tracking algorithm and product changes in a single month.",
+        "title": "Google AI Mode Questionnaire Style Follow-Up Responses",
+        "url": "https://www.seroundtable.com/google-ai-mode-follow-up-questionnaire-42640.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Google is testing a multiple-choice questionnaire format for follow-up interactions within AI Mode, building on its existing predefined-answer follow-up tests. Understanding how AI Mode refines user intent through structured prompts is relevant for optimizing content to surface across conversational search paths.",
         "relevance": 4
       },
       {
-        "title": "GEO news, analysis, and trends - Search Engine Land",
-        "url": "https://searchengineland.com/library/ai-seo/generative-engine-optimization",
+        "title": "Google Search AI Mode Toggle Seems Yahoo Pivot Like",
+        "url": "https://www.seroundtable.com/google-search-ai-mode-pivot-42631.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Google has changed its homepage search box so that the AI Mode button now toggles between standard Google Search and AI Mode interfaces, a behavior compared to Yahoo's recently announced Pivot Search concept. The shift in default UI signals growing emphasis on AI Mode as a primary search surface that SEO and GEO strategies must account for.",
+        "relevance": 4
+      },
+      {
+        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini & Google AI",
+        "url": "https://llmpulse.ai/data-studies/top-cited-domains",
         "source": "web search",
-        "summary": "Search Engine Land's dedicated GEO library aggregates ongoing news, analysis, and trend coverage around generative engine optimization. It is a reliable enterprise-grade reference hub for staying current on AI answer-surface strategy.",
+        "summary": "This data study examines which domains are most frequently cited across major AI answer engines including ChatGPT, Perplexity, Gemini, and Google AI, providing a benchmark for GEO visibility measurement. Enterprise SEO teams can use domain citation data to gauge and improve their AI search presence.",
         "relevance": 4
       }
     ]
