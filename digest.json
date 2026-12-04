@@ -1,81 +1,108 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30T14:12:39.510247+00:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T04:42:57.493622+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "Report: Googlebot Can Render Up To 249 Files Per Page",
-        "url": "https://www.seroundtable.com/googlebot-250-files-per-page-42633.html",
+        "title": "Google Corrects How Googlebot Interprets robots.txt Specs",
+        "url": "https://www.seroundtable.com/googlebot-interprets-robots-txt-specifications-42670.html",
         "source": "Search Engine Roundtable",
-        "summary": "A new report by Franz Enzenhofer states that Googlebot loads at most 249 page resources per render, covering stylesheets, scripts, images, fonts, and API calls, with HTML not counted toward this limit. Enterprise sites with heavy resource dependencies should audit page resource counts against this ceiling.",
+        "summary": "Google updated its robots.txt interpretation documentation to add 429 alongside 5xx errors, correct how uncached 5xx errors are handled, remove the note about 503 retry frequency, and generalize the timeframe for when a robots.txt is unreachable. Enterprise SEOs managing large crawl budgets should audit their error handling against the corrected spec.",
         "relevance": 5
       },
       {
-        "title": "Google Search Ranking Volatility - The Calm Before The Storm",
-        "url": "https://www.seroundtable.com/google-search-ranking-volatility-calm-before-the-storm-42638.html",
+        "title": "Google Hotel Center Updates Free Booking Link Impressions Reporting",
+        "url": "https://www.seroundtable.com/google-hotel-center-free-booking-link-impressions-change-42671.html",
         "source": "Search Engine Roundtable",
-        "summary": "Following the completed rollout of the November 2026 core update, Google has pre-announced a December 2026 core update and released new search ranking documentation covering AI ranking and linking signals. The piece flags heightened uncertainty in the SEO community about the scale of the upcoming update.",
+        "summary": "Google has changed how it counts free booking link impressions in Hotel Center, now better preventing duplicate counts during real-time price updates. This is a reporting-only change and does not affect actual clicks received through free booking links, making it directly relevant to travel and cruise SEO performance measurement.",
         "relevance": 5
       },
       {
-        "title": "Click Data Coming To Google Search Console Generative AI Report",
-        "url": "https://www.seroundtable.com/google-search-console-to-add-click-data-for-generative-al-features-report-42639.html",
+        "title": "Google Aggregator and Supplier Features Can Show In AI Mode and AI Overviews",
+        "url": "https://www.seroundtable.com/google-aggregator-supplier-ai-search-42682.html",
         "source": "Search Engine Roundtable",
-        "summary": "Google plans to add click data to the Search Console Generative AI features report within coming weeks, reportedly rolling out first under NDA before broader access. This will give SEO teams a direct signal for measuring organic performance within AI-surfaced results.",
+        "summary": "Google updated its aggregator and supplier feature help documentation to confirm these structured features can now appear within AI Mode and AI Overviews results. This follows a similar update to the ecosystem carousel documentation and has direct implications for travel aggregators and OTAs optimizing structured data for AI answer surfaces.",
         "relevance": 5
       },
       {
-        "title": "Reddit Continues To Decline In Google & Stock Price",
-        "url": "https://www.seroundtable.com/reddit-continues-to-decline-42637.html",
+        "title": "Google European Ecosystem Carousel Also Shows In AI Mode",
+        "url": "https://www.seroundtable.com/google-european-ecosystem-carousel-ai-mode-42673.html",
         "source": "Search Engine Roundtable",
-        "snippet": "",
-        "summary": "Reddit is ranking for fewer queries and receiving fewer Google Search visits, a trend acknowledged by Reddit CEO Steve Huffman on an earnings call, who said the platform is adapting to other traffic sources. This signals a potential shift in how user-generated content forums perform in Google rankings.",
+        "summary": "Google updated its ecosystem carousel help documentation to confirm the carousel is now available in AI Mode results. This is relevant for European travel and automotive brands managing structured product carousels who need visibility into how their content surfaces in AI-powered search.",
+        "relevance": 4
+      },
+      {
+        "title": "Why Google Keeps Choosing A Different Canonical and When To Let It",
+        "url": "https://www.searchenginejournal.com/why-google-keeps-choosing-a-different-canonical-when-to-let-it-ask-an-seo/599275/",
+        "source": "Search Engine Journal",
+        "summary": "This piece examines why Google overrides specified canonical tags and when site owners should stop attempting to force a particular canonical. A persistent challenge for enterprise sites with large URL footprints, duplicate parameters, or multi-regional structures.",
+        "relevance": 4
+      },
+      {
+        "title": "Google: Previous Spammy Domain History Can Be Problematic For A While",
+        "url": "https://www.seroundtable.com/google-spammy-domain-history-seo-42661.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Google's John Mueller confirmed that a domain's prior spammy history can negatively affect its performance for an extended period, even after ownership changes or spam removal. Enterprise teams acquiring domains or rebranding sites should factor historical trust signals into their migration planning.",
         "relevance": 3
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "Google's New Documentation Shows How AI Search Ranks Web Pages",
-        "url": "https://www.searchenginejournal.com/googles-new-documentation-shows-how-ai-search-ranks-web-pages/599343/",
+        "title": "The Panda-Style Update Happened - Google Called It The November Core Update",
+        "url": "https://www.searchenginejournal.com/the-panda-style-update-happened-google-called-it-the-november-core-update/599767/",
         "source": "Search Engine Journal",
-        "summary": "Google has published new documentation explaining how AI Search ranks web pages, offering SEO practitioners direct insight into best practices for visibility within AI-driven results. This is directly relevant to enterprise teams optimizing for AI Overviews and AI Mode.",
+        "summary": "Google's November core update caused templated page sections to lose visibility, drawing comparisons to the original Panda update's impact on thin and formulaic content. Site owners are advised to review templated sections as a starting point before December.",
         "relevance": 5
       },
       {
-        "title": "AI Shopping Agents Are Starting To Buy: What Websites Need For 2027",
-        "url": "https://www.searchenginejournal.com/ai-shopping-agents-are-starting-to-buy-what-websites-need/598647/",
+        "title": "Google's Core Update Saw Blog Traffic Fall As Store Pages Gained",
+        "url": "https://www.searchenginejournal.com/googles-core-update-saw-blog-traffic-fall-as-store-pages-gained/600168/",
         "source": "Search Engine Journal",
-        "summary": "AI shopping agents are now actively researching, comparing, shortlisting, and beginning to execute purchases, and the article outlines seven steps to prepare websites for agent-driven traffic in 2027. This is particularly relevant for enterprise e-commerce and travel brands whose inventory and pricing are targeted by agentic AI.",
-        "relevance": 4
+        "summary": "Across one agency's client portfolio, blog posts lost rankings during the first two weeks of the recent core update while product and category pages gained clicks. This pattern signals a continued shift in Google's preference toward transactional and commercial content over informational blog content.",
+        "relevance": 5
+      },
+      {
+        "title": "Google's UK AI Click Tag Is Already Showing Up In Shared Links",
+        "url": "https://www.searchenginejournal.com/google-uk-ai-click-tag-shared-links/600178/",
+        "source": "Search Engine Journal",
+        "summary": "A URL parameter Google uses to mark UK clicks originating from AI Overviews and AI Mode is also appearing in shared links, which means analytics segments relying on this tag alone will misattribute traffic without a referrer check. Enterprise analytics teams tracking AI-driven organic traffic need to adjust their segmentation logic accordingly.",
+        "relevance": 5
+      },
+      {
+        "title": "Google Updates Guidance On AI SEO With More Actionable Advice",
+        "url": "https://www.searchenginejournal.com/google-updates-guidance-on-ai-seo-with-more-actionable-advice/600030/",
+        "source": "Search Engine Journal",
+        "summary": "Google has expanded its official AI SEO guidance to include more actionable recommendations for improving visibility in AI-powered search surfaces. This is a primary source update that content and SEO teams should review to align strategy with Google's stated best practices.",
+        "relevance": 5
+      },
+      {
+        "title": "Google, OpenAI, And Microsoft Now Report AI Visibility, And Each One Counts Something Different",
+        "url": "https://www.searchenginejournal.com/google-openai-and-microsoft-now-report-ai-visibility-and-each-one-counts-something-different/599330/",
+        "source": "Search Engine Journal",
+        "summary": "Google Search Console, ChatGPT's Business Hub, and Bing Webmaster Tools each offer first-party AI visibility reporting, but the methodologies differ in ways that mean the three platforms will never produce consistent numbers. Enterprise SEOs building cross-platform GEO dashboards need to understand these definitional gaps before drawing comparisons.",
+        "relevance": 5
+      },
+      {
+        "title": "How to improve brand visibility in AI search: 8 data-backed content changes to try",
+        "url": "https://blog.hubspot.com/marketing/improve-brand-visibility-ai-search",
+        "source": "HubSpot Marketing",
+        "summary": "This piece outlines data-backed content changes aimed at improving brand visibility in AI-powered search results. Relevant for enterprise content teams building GEO strategies, though it originates from a vendor blog rather than a primary research source.",
+        "relevance": 3
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Report: Google Search To Transform Into Personal Knowledge Agent In 2027",
-        "url": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html",
+        "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers",
+        "url": "https://www.seroundtable.com/google-ai-mode-gemini-4-neon-42681.html",
         "source": "Search Engine Roundtable",
-        "summary": "Internal Google documents from Liz Reid, Google's head of Search, reportedly outline plans to evolve Google Search into a personal knowledge agent by 2027, according to Business Insider. This strategic direction has significant implications for GEO and content visibility planning in enterprise search programs.",
-        "relevance": 5
-      },
-      {
-        "title": "Google AI Mode Questionnaire Style Follow-Up Responses",
-        "url": "https://www.seroundtable.com/google-ai-mode-follow-up-questionnaire-42640.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google is testing a multiple-choice questionnaire format for follow-up interactions within AI Mode, building on its existing predefined-answer follow-up tests. Understanding how AI Mode refines user intent through structured prompts is relevant for optimizing content to surface across conversational search paths.",
+        "summary": "Google has rolled out Gemini 4 Neon as the latest available model within Google AI Mode in Search, available to Google AI Pro and Ultra subscribers. Understanding which underlying model is powering AI Mode is relevant for teams testing GEO content performance and citation behavior.",
         "relevance": 4
       },
       {
-        "title": "Google Search AI Mode Toggle Seems Yahoo Pivot Like",
-        "url": "https://www.seroundtable.com/google-search-ai-mode-pivot-42631.html",
+        "title": "Google AI Overviews With Follow Up Query Carousel",
+        "url": "https://www.seroundtable.com/google-ai-overviews-follow-up-query-carousel-42660.html",
         "source": "Search Engine Roundtable",
-        "summary": "Google has changed its homepage search box so that the AI Mode button now toggles between standard Google Search and AI Mode interfaces, a behavior compared to Yahoo's recently announced Pivot Search concept. The shift in default UI signals growing emphasis on AI Mode as a primary search surface that SEO and GEO strategies must account for.",
-        "relevance": 4
-      },
-      {
-        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini & Google AI",
-        "url": "https://llmpulse.ai/data-studies/top-cited-domains",
-        "source": "web search",
-        "summary": "This data study examines which domains are most frequently cited across major AI answer engines including ChatGPT, Perplexity, Gemini, and Google AI, providing a benchmark for GEO visibility measurement. Enterprise SEO teams can use domain citation data to gauge and improve their AI search presence.",
+        "summary": "Google AI Overviews can display a carousel of links that trigger follow-up queries directly into AI Mode, extending the conversational search journey beyond the initial overview. This feature has implications for how content is structured to remain visible across multi-turn AI search sessions.",
         "relevance": 4
       }
     ]
