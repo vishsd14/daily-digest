@@ -1,131 +1,123 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08T14:47:58.371276+00:00",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T17:11:39.302482+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "Google Unleashed The December 2026 Spam Update",
-        "url": "https://www.seroundtable.com/google-december-2026-spam-update-42709.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google launched a global December 2026 spam update affecting all languages, with rollout estimated at up to two weeks. Any site engaging in spam practices may be impacted, and Google notes some ranking losses from spam updates cannot be reversed.",
+        "title": "Generative AI Performance Data and Platform Properties Now in Search Console API",
+        "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
+        "source": "Google Search Central Blog",
+        "summary": "Google has added generative AI performance data and platform properties to the Search Console API, allowing developers and SEOs to work with AI visibility data programmatically. This follows last week's Search Console reporting updates and addresses two of the most requested capabilities from the search ecosystem.",
         "relevance": 5
       },
       {
-        "title": "Report: $130 Billion Public Company Dropped Out Of Google Search Over Tech Issue?",
-        "url": "https://www.seroundtable.com/billion-dollar-google-penalty-42701.html",
+        "title": "Google December 2026 Spam Update Has Finished Rolling Out",
+        "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
         "source": "Search Engine Roundtable",
-        "summary": "Cybersecurity firm Fortinet, valued at approximately $130 billion, has reportedly had its homepage delisted from Google Search and experienced significant ranking declines attributed to a manual action or technical issue. The case is generating substantial discussion in the SEO community as a high-profile example of enterprise-scale Google penalties.",
+        "summary": "The Google December 2026 spam update completed its rollout in roughly one day, starting December 8 at 3am ET and finishing December 9 at 7:43am ET. The author anticipates the December 2026 core update may begin rolling out soon.",
         "relevance": 5
       },
       {
-        "title": "Google Shares A Notification Over Blocking Googlebot With HTTP 403",
-        "url": "https://www.seroundtable.com/google-notification-blocking-googlebot-http-403-42705.html",
+        "title": "Google: Blocking Crawling Of Explicit Videos May Demote All Explicit Pages, Not Just Videos",
+        "url": "https://www.seroundtable.com/google-explicit-video-demotion-42722.html",
         "source": "Search Engine Roundtable",
-        "summary": "Google's John Mueller shared an example of the outreach notification Google may send via Search Console to sites inadvertently blocking Googlebot with HTTP 403 responses. This is directly relevant to enterprise sites where CDN or security configurations may silently block crawling.",
-        "relevance": 5
-      },
-      {
-        "title": "Google Search Console Precision Improvements In Branded Query Classification",
-        "url": "https://www.seroundtable.com/google-search-console-improvements-in-branded-query-classification-42704.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Starting December 5, 2026, Google Search Console performance reports may show a decrease in clicks and impressions for branded query filters due to precision improvements in how branded queries are classified. Enterprise SEO teams tracking brand vs. non-brand segmentation should account for this data shift.",
-        "relevance": 5
-      },
-      {
-        "title": "Google Discover Combats AI Slop & Eligibility Gate",
-        "url": "https://www.seroundtable.com/google-discover-ai-slop-eligibility-gate-42689.html",
-        "source": "Search Engine Roundtable",
-        "snippet": "",
-        "summary": "At Google Search Central Live in Zurich, Google revealed that Discover has aligned to Search signals specifically designed to target and filter out AI-generated low-quality content. This introduces what appears to be a new eligibility gate for Discover distribution, with direct implications for content teams using AI at scale.",
+        "summary": "Google has updated its SEO guidelines to clarify that blocking Googlebot from accessing explicit videos can result in demotion of all explicit pages on a site, not only the video pages themselves. This is a notable crawl policy change with broader site-wide ranking implications.",
         "relevance": 4
       },
       {
-        "title": "Google News GAI Features: Story Previews, Audio Briefings & Multimedia",
-        "url": "https://www.seroundtable.com/google-news-gai-features-42691.html",
+        "title": "Google Search Console Adds API For AI Performance Data and Platform Properties",
+        "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
         "source": "Search Engine Roundtable",
-        "summary": "Google published new Publisher Center documentation explaining that licensed content powers Google News generative AI features including story previews, audio briefings, and multimedia article cards. Publishers in travel and other verticals with Google News presence should review how their content may be used in these AI-driven formats.",
+        "summary": "Google announced API access to AI performance data and platform properties within Google Search Console, enabling programmatic retrieval of generative AI visibility metrics. This is a companion report to the Google Search Central Blog post on the same release.",
         "relevance": 4
+      },
+      {
+        "title": "The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI",
+        "url": "https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/",
+        "source": "Search Engine Journal",
+        "summary": "This framework helps site owners decide which AI and search bots to block, rate-limit, or allow in order to control crawl costs while maintaining content visibility in AI-generated answers. It is directly relevant to enterprise sites managing large crawl budgets and AI indexation strategy.",
+        "relevance": 4
+      },
+      {
+        "title": "How Agentic AI Enables Self-Healing Websites",
+        "url": "https://martech.org/how-agentic-ai-enables-self-healing-websites/",
+        "source": "MarTech",
+        "summary": "The piece explores how agentic AI can turn website health monitoring from a periodic audit into a continuous automated process, with implications for discoverability and customer experience. This intersects with enterprise technical SEO operations and site reliability at scale.",
+        "relevance": 3
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "Google Announces December 2026 Spam Update",
-        "url": "https://www.searchenginejournal.com/google-announces-december-2026-spam-update/600601/",
+        "title": "Google Published New Research On Blocking GEO AI SEO Spam",
+        "url": "https://www.searchenginejournal.com/google-search-inject/600766/",
         "source": "Search Engine Journal",
-        "summary": "Search Engine Journal reports that Google's December 2026 spam update includes new guidance indicating that some ranking losses resulting from spam violations cannot be reversed. Enterprise content and SEO teams should audit for any practices that could be flagged under the updated criteria.",
+        "summary": "Google has published research called SearchInject that identifies methods for detecting and excluding content specifically crafted to manipulate AI search results. This is directly relevant to enterprise GEO strategy as it signals Google's intent to algorithmically penalize AI-answer manipulation tactics.",
         "relevance": 5
       },
       {
-        "title": "Forget Google Zero, The Real Threat Is Discover Zero",
-        "url": "https://www.searchenginejournal.com/forget-google-zero-the-real-threat-is-discover-zero/600114/",
+        "title": "5 AI Search Predictions For 2026 Revisited: Fewer Clicks Was The Easy One",
+        "url": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
         "source": "Search Engine Journal",
-        "summary": "Discover traffic is reportedly diminishing in mature markets, with AI expected to absorb a significant share of what remains, prompting the argument that brands should treat Discover as supplementary traffic and prioritize building direct reader loyalty instead.",
+        "summary": "A retrospective check of five AI search predictions made for 2026 finds that reduced click-through rates were the most straightforward outcome, while attribution, bot management, and content feed strategies proved more complex. Useful for calibrating enterprise AI search planning for the year ahead.",
         "relevance": 4
       },
       {
-        "title": "What Still Works For Brand Discovery As AI Changes Search",
-        "url": "https://www.searchenginejournal.com/what-still-works-for-brand-discovery-as-ai-changes-search/599143/",
+        "title": "Google Tests Ads For Early Research Questions In Search",
+        "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
         "source": "Search Engine Journal",
-        "summary": "Ahrefs CMO Tim Soulo discusses how search, attention, and word-of-mouth continue to drive brand discovery as AI reshapes how customers find answers online. The perspective is relevant for enterprise brands evaluating how to maintain visibility across both traditional and AI-mediated search channels.",
+        "summary": "Google is piloting ads targeted at early-stage research queries and has acknowledged that rebuilding the ads experience for AI search will take considerable time. This is relevant to enterprise teams planning how paid and organic strategies will coexist in AI-transformed search results.",
         "relevance": 4
       },
       {
-        "title": "More Than Half Of Shoppers Used AI On Black Friday, But AI Agents Only Placed 1 Order In 6,150",
-        "url": "https://www.searchenginejournal.com/more-than-half-of-shoppers-used-ai-on-black-friday-but-ai-agents-only-placed-1-order-in-6150/600426/",
-        "source": "Search Engine Journal",
-        "summary": "Data from Black Friday shows that while more than half of shoppers engaged with AI tools during the shopping process, autonomous AI agents completed very few actual transactions, highlighting a gap between AI-assisted research and AI-driven conversion. This has implications for how travel and e-commerce brands should prioritize their AI search investment versus conversion optimization.",
-        "relevance": 3
-      },
-      {
-        "title": "Keywords vs. Prompts: Why They Measure Different Things",
-        "url": "https://blog.hubspot.com/marketing/keywords-vs-prompts",
-        "source": "HubSpot Marketing",
-        "summary": "This piece examines the fundamental measurement differences between traditional keyword tracking and prompt-based AI search queries, which operate on distinct intent and structure models. Understanding this distinction is directly applicable to enterprise SEO teams building GEO measurement frameworks alongside traditional reporting.",
+        "title": "Lead Generation Challenges in the Age of AI Search",
+        "url": "https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search",
+        "source": "HubSpot Marketing Blog",
+        "summary": "The piece addresses how AI search is creating new obstacles for lead capture, a concern directly applicable to enterprise travel and automotive sectors where organic search drives high-intent lead volume. Title and context indicate coverage of structural changes to the search-to-conversion funnel.",
         "relevance": 3
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Google AI Mode Gets Recipe Carousels For Unbranded Queries",
-        "url": "https://www.seroundtable.com/google-ai-mode-recipe-carousels-unbranded-queries-42694.html",
+        "title": "How to Get Cited by ChatGPT (Based on Our Data)",
+        "url": "https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/",
+        "source": "Ahrefs Blog",
+        "summary": "Ahrefs examines data-backed patterns behind ChatGPT citations, noting that OpenAI's Business Hub currently only surfaces site-level citation totals rather than page-level detail, making it difficult to identify which content earns AI mentions. The analysis provides actionable direction for GEO practitioners working to improve citation rates.",
+        "relevance": 5
+      },
+      {
+        "title": "AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes",
+        "url": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
+        "source": "Search Engine Journal",
+        "summary": "This piece outlines a prioritization method for fixing AI visibility issues including missing brand mentions, uncited pages, and technical barriers, and describes how to validate whether fixes have improved citation performance. It is directly actionable for enterprise GEO programs managing large content backlogs.",
+        "relevance": 5
+      },
+      {
+        "title": "Google Search Iterating To Get It Right For Creators",
+        "url": "https://www.seroundtable.com/google-iterating-search-42719.html",
         "source": "Search Engine Roundtable",
-        "summary": "Google AI Mode is now displaying recipe carousel cards for generic, unbranded queries, expanding a format previously limited to branded searches. This signals that structured content in AI Mode is being surfaced more broadly for category-level queries, a pattern worth monitoring in travel and other verticals.",
+        "summary": "Google's VP of Engineering for Search stated the company is actively working to improve how AI search features treat creators and content publishers, acknowledging ongoing feedback from the ecosystem. This signals continued evolution of how publisher content is surfaced in AI-generated answers.",
         "relevance": 4
       },
       {
-        "title": "Attribution and Factuality in Search Generative AI Features",
-        "url": "https://developers.google.com/search/docs/fundamentals/gen-ai-attribution-factuality",
-        "source": "Google Search Central via Hacker News",
-        "summary": "Google has published official documentation on how attribution and factuality are handled within its generative AI search features. This is a foundational reference for GEO practitioners seeking to understand how content is selected, cited, and attributed in AI-generated search responses.",
-        "relevance": 5
-      },
-      {
-        "title": "Why Google's Search Chief Insists AI Is Best Thing That Has Ever Happened",
-        "url": "https://fortune.com/2026/12/07/google-nick-fox-ai-best-thing-search-splinternet-ads-brainstorm-ai/",
-        "source": "Fortune via Hacker News",
-        "summary": "Google's search chief Nick Fox made the case at a Brainstorm AI event that AI represents the most significant positive development for search, touching on topics including the splinternet and the role of ads. The strategic framing from Google's search leadership is relevant context for enterprise teams planning AI search investment.",
+        "title": "Americans Increasingly Say They See AI Summaries in Search Results",
+        "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
+        "source": "Pew Research Center",
+        "summary": "Pew Research reports that growing numbers of Americans report encountering AI-generated summaries in their search results, providing third-party consumer-level evidence of AI answer surface adoption. This data point supports the business case for prioritizing GEO investment in enterprise search strategy.",
         "relevance": 4
       },
       {
-        "title": "ChatGPT Citation Drops Look Like Unannounced Google Core Updates",
-        "url": "https://searchengineland.com/chatgpt-citation-drops-unannounced-google-core-updates-501912",
-        "source": "Search Engine Land",
-        "summary": "Search Engine Land reports that sudden drops in ChatGPT citation volume for specific domains exhibit patterns similar to unannounced Google core algorithm updates, suggesting LLMs may periodically re-evaluate which sources they surface. Enterprise GEO teams should track citation volatility alongside traditional ranking monitoring.",
-        "relevance": 5
+        "title": "Google AI Mode Broken-Hyphen Article Card Bug Drops The Citations Title Link",
+        "url": "https://www.seroundtable.com/google-ai-mode-broken-hyphen-article-card-bug-42690.html",
+        "source": "Search Engine Roundtable",
+        "summary": "A reproducible bug in Google AI Mode causes article citation cards to truncate headlines at hyphens, dropping the full title and potentially the link. Enterprise publishers with hyphenated brand names or article titles in AI Mode citations should be aware of this rendering issue.",
+        "relevance": 3
       },
       {
-        "title": "5 Unexpected Findings From A Year Of Tracking AI Answers",
-        "url": "https://searchengineland.com/tracking-ai-answers-year-unexpected-findings-503814",
-        "source": "Search Engine Land",
-        "summary": "Search Engine Land shares findings from a year-long study tracking AI-generated answers, surfacing patterns that challenge common assumptions about how AI search engines select and cite content. The empirical data is directly useful for refining GEO content and citation strategies.",
-        "relevance": 5
-      },
-      {
-        "title": "ChatGPT Looks Beyond Google's First Page for 77% of Its Information",
-        "url": "https://newsbywire.com/chatgpt-looks-beyond-googles-first-page-for-77-of-its-information/",
-        "source": "NewsByWire",
-        "summary": "Research cited by NewsByWire indicates that ChatGPT draws approximately 77% of its source material from pages that do not rank on the first page of Google results. This finding challenges the assumption that Google page-one rankings alone determine AI citation eligibility and has significant implications for enterprise GEO strategy.",
-        "relevance": 5
+        "title": "How to Repurpose Existing Content for AEO",
+        "url": "https://blog.hubspot.com/marketing/repurpose-existing-content-for-aeo",
+        "source": "HubSpot Marketing Blog",
+        "summary": "The article covers strategies for adapting existing content to perform in answer engine optimization contexts, relevant for enterprise teams with large content libraries looking to improve AI answer surface coverage without creating net-new content. Practical for travel and automotive verticals with deep editorial archives.",
+        "relevance": 3
       }
     ]
   }
