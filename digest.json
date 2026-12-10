@@ -1,122 +1,101 @@
 {
-  "date": "2026-12-09",
-  "generated_at": "2026-12-09T17:11:39.302482+00:00",
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:44:36.336388+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "Generative AI Performance Data and Platform Properties Now in Search Console API",
-        "url": "https://developers.google.com/search/blog/2026/12/search-console-api-ai-platforms",
-        "source": "Google Search Central Blog",
-        "summary": "Google has added generative AI performance data and platform properties to the Search Console API, allowing developers and SEOs to work with AI visibility data programmatically. This follows last week's Search Console reporting updates and addresses two of the most requested capabilities from the search ecosystem.",
+        "title": "Bots Impacting Google Search Console Performance Reports",
+        "url": "https://www.seroundtable.com/google-search-console-performance-reports-bots-42730.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Bot traffic has been inflating Google Search Console performance reports, with data from Morningscore indicating the issue began around October 31, 2026. Enterprise SEO teams relying on GSC for traffic measurement should audit their data for anomalies from that date onward.",
         "relevance": 5
       },
       {
-        "title": "Google December 2026 Spam Update Has Finished Rolling Out",
-        "url": "https://www.seroundtable.com/google-december-2026-spam-update-done-42721.html",
+        "title": "Google Search Quality Raters Guidelines Updated After Almost 15 Months",
+        "url": "https://www.seroundtable.com/google-search-quality-raters-guidelines-updated-42734.html",
         "source": "Search Engine Roundtable",
-        "summary": "The Google December 2026 spam update completed its rollout in roughly one day, starting December 8 at 3am ET and finishing December 9 at 7:43am ET. The author anticipates the December 2026 core update may begin rolling out soon.",
-        "relevance": 5
-      },
-      {
-        "title": "Google: Blocking Crawling Of Explicit Videos May Demote All Explicit Pages, Not Just Videos",
-        "url": "https://www.seroundtable.com/google-explicit-video-demotion-42722.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google has updated its SEO guidelines to clarify that blocking Googlebot from accessing explicit videos can result in demotion of all explicit pages on a site, not only the video pages themselves. This is a notable crawl policy change with broader site-wide ranking implications.",
+        "summary": "Google issued a minor update to its Search Quality Raters guidelines, the first revision in nearly 15 months, adding seven new pages with clarifications on query interpretation and guidance for multipart queries. Google confirmed the update makes no changes to how sites are ranked.",
         "relevance": 4
       },
       {
-        "title": "Google Search Console Adds API For AI Performance Data and Platform Properties",
-        "url": "https://www.seroundtable.com/google-sc-ai-api-access-42726.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google announced API access to AI performance data and platform properties within Google Search Console, enabling programmatic retrieval of generative AI visibility metrics. This is a companion report to the Google Search Central Blog post on the same release.",
-        "relevance": 4
-      },
-      {
-        "title": "The Grand Bargain Is Broken: A New Framework For Managing Bot Traffic In The Age Of AI",
-        "url": "https://www.searchenginejournal.com/a-new-framework-for-managing-bot-traffic-in-the-age-of-ai/594081/",
+        "title": "November Core Update Hit Scaled And Commodity Content - Patterns From 30+ Sites",
+        "url": "https://www.searchenginejournal.com/november-core-update-hit-scaled-and-commodity-content-patterns-from-30-sites/600622/",
         "source": "Search Engine Journal",
-        "summary": "This framework helps site owners decide which AI and search bots to block, rate-limit, or allow in order to control crawl costs while maintaining content visibility in AI-generated answers. It is directly relevant to enterprise sites managing large crawl budgets and AI indexation strategy.",
-        "relevance": 4
+        "summary": "Analysis of more than 30 sites shows the November core update disproportionately penalized scaled and commodity content that lacks differentiated brand identity. The pattern suggests content that could belong to any competitor without modification was the primary loser in this update cycle.",
+        "relevance": 5
       },
       {
-        "title": "How Agentic AI Enables Self-Healing Websites",
-        "url": "https://martech.org/how-agentic-ai-enables-self-healing-websites/",
-        "source": "MarTech",
-        "summary": "The piece explores how agentic AI can turn website health monitoring from a periodic audit into a continuous automated process, with implications for discoverability and customer experience. This intersects with enterprise technical SEO operations and site reliability at scale.",
+        "title": "Google AI Mode Tests URLs On Sponsored Results",
+        "url": "https://www.seroundtable.com/google-ai-mode-ads-urls-42727.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Google is testing the display of URLs within sponsored ad snippets inside AI Mode, with the same ad appearing both with and without a URL beneath the headline. This signals continued evolution of ad presentation within AI-native search surfaces.",
         "relevance": 3
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "Google Published New Research On Blocking GEO AI SEO Spam",
-        "url": "https://www.searchenginejournal.com/google-search-inject/600766/",
+        "title": "The Top GEO Tactics From 2024 Stopped Working - Keyword Stuffing Now Beats Them",
+        "url": "https://www.searchenginejournal.com/the-top-geo-tactics-from-2024-stopped-working-keyword-stuffing-now-beats-them/600423/",
         "source": "Search Engine Journal",
-        "summary": "Google has published research called SearchInject that identifies methods for detecting and excluding content specifically crafted to manipulate AI search results. This is directly relevant to enterprise GEO strategy as it signals Google's intent to algorithmically penalize AI-answer manipulation tactics.",
+        "summary": "New research indicates that stylistic GEO tactics popular in 2024 have lost effectiveness as AI models are updated, while more mechanical fixes such as keyword repetition are showing more durable citation lift. The findings highlight the risk of optimizing for a specific model generation rather than cross-model fundamentals.",
         "relevance": 5
       },
       {
-        "title": "5 AI Search Predictions For 2026 Revisited: Fewer Clicks Was The Easy One",
-        "url": "https://www.searchenginejournal.com/how-did-my-2026-seo-aeo-geo-predictions-age/600429/",
+        "title": "Multilingual SEO: 3 Steps to Improve International AI Search Visibility",
+        "url": "https://www.searchenginejournal.com/international-ai-search-visibility-weglot-spa/599795/",
         "source": "Search Engine Journal",
-        "summary": "A retrospective check of five AI search predictions made for 2026 finds that reduced click-through rates were the most straightforward outcome, while attribution, bot management, and content feed strategies proved more complex. Useful for calibrating enterprise AI search planning for the year ahead.",
+        "summary": "A Weglot study found that sites covering topics in both English and Spanish were cited by AI search engines nearly twice as often as single-language counterparts. The article outlines a three-step process for identifying multilingual content gaps that limit AI citation opportunities.",
         "relevance": 4
       },
       {
-        "title": "Google Tests Ads For Early Research Questions In Search",
-        "url": "https://www.searchenginejournal.com/google-nick-fox-discovery-ads-pilot/600671/",
+        "title": "Why Does AI Recommend Different Brands In Different Languages?",
+        "url": "https://www.searchenginejournal.com/why-does-ai-recommend-different-brands-in-different-languages/596879/",
         "source": "Search Engine Journal",
-        "summary": "Google is piloting ads targeted at early-stage research queries and has acknowledged that rebuilding the ads experience for AI search will take considerable time. This is relevant to enterprise teams planning how paid and organic strategies will coexist in AI-transformed search results.",
+        "summary": "Follow-up testing across five languages shows that Claude weighs decision criteria such as price differently depending on the language of a query, resulting in different brand recommendations and varying confidence levels. This has direct implications for enterprise brands managing international GEO strategies.",
         "relevance": 4
       },
       {
-        "title": "Lead Generation Challenges in the Age of AI Search",
-        "url": "https://blog.hubspot.com/marketing/lead-capture-challenges-ai-search",
-        "source": "HubSpot Marketing Blog",
-        "summary": "The piece addresses how AI search is creating new obstacles for lead capture, a concern directly applicable to enterprise travel and automotive sectors where organic search drives high-intent lead volume. Title and context indicate coverage of structural changes to the search-to-conversion funnel.",
+        "title": "Cloudflare Will Extend Page Data Sharing For AI To Every Site",
+        "url": "https://www.searchenginejournal.com/cloudflare-will-extend-page-data-sharing-for-ai-to-every-site/601028/",
+        "source": "Search Engine Journal",
+        "summary": "Cloudflare plans to share customers page data with participating search and AI services by default, expanding a program previously limited to opted-in sites. The article details what data is shared, what is excluded, and how site owners can opt out.",
+        "relevance": 4
+      },
+      {
+        "title": "Google Year In Search 2026 - The Top US and Global Trending Searches",
+        "url": "https://www.searchenginejournal.com/google-year-in-search-2026/600929/",
+        "source": "Search Engine Journal",
+        "summary": "Google released its Year in Search 2026 report, noting that searches are becoming longer and more personal in nature. The report provides year-end trend data relevant to content planning for travel and other consumer verticals.",
         "relevance": 3
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "How to Get Cited by ChatGPT (Based on Our Data)",
-        "url": "https://ahrefs.com/blog/how-to-get-cited-by-chatgpt/",
-        "source": "Ahrefs Blog",
-        "summary": "Ahrefs examines data-backed patterns behind ChatGPT citations, noting that OpenAI's Business Hub currently only surfaces site-level citation totals rather than page-level detail, making it difficult to identify which content earns AI mentions. The analysis provides actionable direction for GEO practitioners working to improve citation rates.",
+        "title": "Same question in two languages changes which sources AI search engines cite",
+        "url": "https://vsrank.net/en/blog/ai-citations-bulgarian-vs-english/",
+        "source": "Hacker News",
+        "summary": "Research demonstrates that posing identical queries in different languages causes AI search engines to cite different sources, with direct implications for brands targeting multilingual audiences through GEO. This finding reinforces the need for language-specific citation strategies rather than a single universal approach.",
         "relevance": 5
       },
       {
-        "title": "AI Visibility Gaps: How To Turn A Backlog Into Shipped Fixes",
-        "url": "https://www.searchenginejournal.com/fix-ai-visibility-gaps-writesonic-spa/599786/",
-        "source": "Search Engine Journal",
-        "summary": "This piece outlines a prioritization method for fixing AI visibility issues including missing brand mentions, uncited pages, and technical barriers, and describes how to validate whether fixes have improved citation performance. It is directly actionable for enterprise GEO programs managing large content backlogs.",
-        "relevance": 5
-      },
-      {
-        "title": "Google Search Iterating To Get It Right For Creators",
-        "url": "https://www.seroundtable.com/google-iterating-search-42719.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google's VP of Engineering for Search stated the company is actively working to improve how AI search features treat creators and content publishers, acknowledging ongoing feedback from the ecosystem. This signals continued evolution of how publisher content is surfaced in AI-generated answers.",
+        "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+        "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+        "source": "Hacker News",
+        "summary": "AI search startup Exa secured a $500 million funding round at a $7 billion valuation, tripling its valuation within seven months. The scale of investment signals continued market conviction in AI-native search infrastructure as an alternative to traditional search engines.",
         "relevance": 4
       },
       {
-        "title": "Americans Increasingly Say They See AI Summaries in Search Results",
-        "url": "https://www.pewresearch.org/short-reads/2026/12/07/americans-increasingly-say-they-see-ai-summaries-in-search-results/",
-        "source": "Pew Research Center",
-        "summary": "Pew Research reports that growing numbers of Americans report encountering AI-generated summaries in their search results, providing third-party consumer-level evidence of AI answer surface adoption. This data point supports the business case for prioritizing GEO investment in enterprise search strategy.",
-        "relevance": 4
-      },
-      {
-        "title": "Google AI Mode Broken-Hyphen Article Card Bug Drops The Citations Title Link",
-        "url": "https://www.seroundtable.com/google-ai-mode-broken-hyphen-article-card-bug-42690.html",
+        "title": "Google Search Stock Charts Links To AI Generated Financial Research",
+        "url": "https://www.seroundtable.com/google-search-stock-charts-ai-financials-42731.html",
         "source": "Search Engine Roundtable",
-        "summary": "A reproducible bug in Google AI Mode causes article citation cards to truncate headlines at hyphens, dropping the full title and potentially the link. Enterprise publishers with hyphenated brand names or article titles in AI Mode citations should be aware of this rendering issue.",
+        "summary": "Google is testing a feature that adds a clickable pill link on stock chart results leading users to AI-generated research pages within Google Finance. The test illustrates Googles continued expansion of AI-generated answer surfaces directly within standard search results.",
         "relevance": 3
       },
       {
-        "title": "How to Repurpose Existing Content for AEO",
-        "url": "https://blog.hubspot.com/marketing/repurpose-existing-content-for-aeo",
-        "source": "HubSpot Marketing Blog",
-        "summary": "The article covers strategies for adapting existing content to perform in answer engine optimization contexts, relevant for enterprise teams with large content libraries looking to improve AI answer surface coverage without creating net-new content. Practical for travel and automotive verticals with deep editorial archives.",
+        "title": "D2C brands shift to generative engine optimization for AI",
+        "url": "https://www.newsbytesapp.com/news/business/d2c-brands-shift-to-generative-engine-optimization-for-ai/tldr",
+        "source": "web search",
+        "summary": "Direct-to-consumer brands are reported to be reallocating optimization efforts toward generative engine optimization as AI-driven search surfaces grow in importance for brand discovery. The shift reflects broader industry movement away from purely traditional SEO toward visibility in AI answer environments.",
         "relevance": 3
       }
     ]
