@@ -1,130 +1,66 @@
 {
-  "date": "2026-12-11",
-  "generated_at": "2026-12-11T19:59:05.556615+00:00",
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T18:45:45.573383+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "Google Pre-Core Update Search Volatility Hits Hard",
-        "url": "https://www.seroundtable.com/google-pre-core-update-volatility-42744.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Significant ranking volatility is being observed ahead of the pre-announced Google December 2026 core update, even though Google has not yet officially confirmed the update has rolled out. The December 2026 spam update completed in a single day on December 9th, leaving practitioners to monitor unexplained flux.",
-        "relevance": 5
-      },
-      {
-        "title": "Search News Buzz Video Recap: Google December 2026 Spam Update Review, Search Console AI API, Google Search Is Iterating & Ads Are Reinventing",
-        "url": "https://www.seroundtable.com/video-12-11-2026-42735.html",
-        "source": "Search Engine Roundtable",
-        "summary": "The Google December 2026 spam update launched December 8th and completed December 9th, and Google also updated its Search Quality Raters Guidelines PDF with minor changes including guidance on multipart queries. The recap also covers the new Search Console AI API and iterative changes to Google Search.",
-        "relevance": 5
-      },
-      {
-        "title": "Google Analytics Now Has Search Console Generative AI Metrics",
-        "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-metrics-42740.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google has made Search Console Generative AI performance metrics, covering both AI Overviews and AI Mode, available directly within Google Analytics. This allows site owners to measure AI-driven search feature performance without leaving the Analytics interface.",
-        "relevance": 5
-      },
-      {
-        "title": "Google Puts AI Overview & AI Mode Clicks In GA4 & Search Console API",
-        "url": "https://www.searchenginejournal.com/google-ai-overview-ai-mode-clicks-ga4-search-console-api/601140/",
+        "title": "Publisher Traffic During Google's November Core Update \u2013 U.K. State Of Publishing 2026",
+        "url": "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/",
         "source": "Search Engine Journal",
-        "summary": "A new Analytics report and an API update bring AI Overviews and AI Mode clicks, impressions, and CTR into reporting tools outside of Search Console. Enterprise SEOs can now pull this data programmatically via the Search Console API.",
-        "relevance": 5
-      },
-      {
-        "title": "11 Common Robots.txt Issues And How To Fix Them",
-        "url": "https://www.searchenginejournal.com/11-common-robots-txt-issues-and-how-to-fix-them/598188/",
-        "source": "Search Engine Journal",
-        "summary": "The article covers robots.txt rules that keep pages crawlable by Googlebot while also allowing SEOs to selectively block AI training bots without losing visibility in AI-powered search. This dual-purpose crawl management angle is directly relevant to enterprise sites managing both traditional and AI search presence.",
+        "summary": "A study of 52 U.K. publishers recording 972 million visits in November found regional news sites fell 7.4% while digital publishers rose 8.2%, with Google's core update rolling out mid-month. The data offers a concrete signal of which publisher categories gained or lost ground during the update.",
         "relevance": 4
       },
       {
-        "title": "Google's Rater Guidelines Add Guidance On Old Pages & Fake Dates",
-        "url": "https://www.searchenginejournal.com/googles-rater-guidelines-add-guidance-on-old-pages-fake-dates/601118/",
+        "title": "Google's Year In Search, A Fast Spam Update & AI Slop Signals \u2013 SEO Pulse",
+        "url": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
         "source": "Search Engine Journal",
-        "summary": "Updated Google Search Quality Rater Guidelines now include a dedicated section on outdated content, addressing fake publication dates and clarifying when older pages can still earn high quality ratings. This is actionable for enterprise content teams managing large archives of travel or automotive pages.",
+        "summary": "A spam update completed quickly, year-end data shows queries are getting longer, and new slides detail the AI slop signals Google uses for Discover. The Discover AI slop signal information is particularly relevant for enterprise content teams managing large publishing footprints.",
         "relevance": 4
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "45% Of Sites That Lost Search Visits Still Grew Total Traffic",
-        "url": "https://www.searchenginejournal.com/45-of-sites-that-lost-search-visits-still-grew-total-traffic/601101/",
-        "source": "Search Engine Journal",
-        "summary": "A two-year comparison of the same websites shows how much organic search visits dropped while AI referrals remained a small offset, yet 45% of those sites still saw total traffic grow from other channels. The data is relevant for enterprise teams building the case for diversified traffic strategies alongside SEO.",
+        "title": "Video: Google December 2026 Spam Update Review, Search Console AI API, Google Search Is Iterating & Ads Are Reinventing",
+        "url": "https://seroundtable.com/video-12-11-2026-42735.html",
+        "source": "web search",
+        "summary": "A video roundup covers the Google December 2026 spam update, a new Search Console AI API, and signals that Google Search and Ads are both undergoing significant changes. The Search Console AI API angle is directly relevant for enterprise teams automating reporting pipelines.",
         "relevance": 4
-      },
-      {
-        "title": "SEO Still Grew At Chewy As AI Referrals Rose 790% From A Small Base",
-        "url": "https://www.searchenginejournal.com/chewy-seo-traffic-growth-ai-referrals/601127/",
-        "source": "Search Engine Journal",
-        "summary": "Chewy's CEO reported that organic search traffic still grew last quarter even as AI-referred traffic rose sharply from a small starting base. The case study offers a rare public data point on the coexistence of traditional SEO growth and emerging AI referral traffic at an enterprise retailer.",
-        "relevance": 4
-      },
-      {
-        "title": "Google Business Profile Vs. ChatGPT Business Hub - Ratings, Access & Reporting Compared",
-        "url": "https://www.searchenginejournal.com/google-business-profile-vs-chatgpt-business-hub-what-changes/597852/",
-        "source": "Search Engine Journal",
-        "summary": "The article compares Google Business Profile and the ChatGPT Business Hub across ratings systems, access requirements, and reporting capabilities, showing how teams can manage and report both side by side. Useful for enterprise brands in travel and automotive that need visibility across both platforms.",
-        "relevance": 4
-      },
-      {
-        "title": "What is query fan-out? A marketer's guide to how AI search picks sources",
-        "url": "https://blog.hubspot.com/marketing/query-fan-out",
-        "source": "Marketing (HubSpot)",
-        "summary": "The guide explains the concept of query fan-out, the process by which AI search engines decompose a user query into multiple sub-queries to select sources for a response. Understanding this mechanism is directly relevant for content strategists trying to optimize for AI-answer surfaces.",
-        "relevance": 4
-      },
-      {
-        "title": "Marketers are cutting other investments to pay for AI",
-        "url": "https://martech.org/marketers-are-cutting-other-investments-to-pay-for-ai/",
-        "source": "MarTech",
-        "summary": "According to the report, 60% of marketers plan to shift existing budgets toward AI in 2027, though many lack the financial metrics needed to evaluate whether those investments will pay off. Enterprise marketing leaders making budget cases for GEO or AI search tooling will find the benchmark relevant.",
-        "relevance": 3
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Google AI Overviews External Links Drops To 15% After Reaching 70%",
-        "url": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Data from Peec AI shows that the rate of external links included in Google AI Overviews fell back to around 15% after a period earlier in the year when it had climbed as high as 70%. The sharp reversal has direct implications for GEO strategies that rely on earning citations within AI Overview responses.",
-        "relevance": 5
-      },
-      {
-        "title": "Google AI Mode Where To Learn More Cards",
-        "url": "https://www.seroundtable.com/google-ai-mode-where-learn-more-42736.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google is testing a new carousel at the bottom of AI Mode results labeled Where to learn more, linking out to publisher websites. This new surface represents an additional citation and traffic opportunity for brands optimizing for AI search visibility.",
-        "relevance": 5
-      },
-      {
-        "title": "ChatGPT Business Hub Open To More With New Verification Methods",
-        "url": "https://www.seroundtable.com/chatgpt-business-hub-open-to-more-businesses-and-adds-verification-methods-42741.html",
-        "source": "Search Engine Roundtable",
-        "summary": "OpenAI is expanding access to the ChatGPT Business Hub to more business categories and introducing additional verification methods for claiming a business presence. Enterprise brands in travel and automotive should evaluate eligibility as the platform grows into a parallel business listing ecosystem.",
-        "relevance": 4
-      },
-      {
-        "title": "ChatGPT Business Hub Insights Gets Custom Date Range Selector",
-        "url": "https://www.seroundtable.com/chatgpt-business-hub-insights-custom-dates-42738.html",
-        "source": "Search Engine Roundtable",
-        "summary": "OpenAI has added a custom date range picker to the ChatGPT Business Hub insights dashboard, enabling brands to analyze their ChatGPT visibility performance across defined time periods. This reporting improvement makes it more practical to track GEO efforts over time.",
-        "relevance": 4
-      },
-      {
-        "title": "AI Rigs Its Research to Prove Its Point",
+        "title": "Search smuggling: AI rigs its research to prove its point",
         "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
         "source": "Hacker News",
-        "snippet": "",
-        "summary": "The post explores the concept of search smuggling, where AI systems selectively retrieve and surface information to support a predetermined conclusion rather than providing balanced results. This behavioral pattern has implications for GEO practitioners trying to understand how AI engines select and weight sources.",
+        "summary": "A high-engagement Hacker News post explores how AI systems can selectively bias their own search retrieval to support a predetermined conclusion, a behavior the author calls search smuggling. Understanding this dynamic is directly actionable for GEO practitioners assessing how LLMs surface and cite content.",
+        "relevance": 5
+      },
+      {
+        "title": "We Analyzed 760 AI Search Answers. One Thing Mattered More Than Google Rankings.",
+        "url": "https://entrepreneur.com/building-a-business/we-analyzed-760-ai-search-answers-one-thing-mattered-more-than-google-rankings",
+        "source": "web search",
+        "summary": "An analysis of 760 AI search answers identifies a factor that outweighs Google rankings in determining which sources AI engines cite and surface. This is directly actionable intelligence for enterprise GEO strategy focused on AI answer-surface visibility.",
+        "relevance": 5
+      },
+      {
+        "title": "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce",
+        "url": "https://arxiv.org/pdf/2511.20867",
+        "source": "web search",
+        "summary": "An academic paper introduces a testbed specifically designed to evaluate generative engine optimization techniques within e-commerce contexts. This is relevant for enterprise travel and retail teams building structured approaches to AI-answer visibility.",
+        "relevance": 4
+      },
+      {
+        "title": "Position: Generative Engine Optimization Creates Underexamined Risks, Governance Must Target Concentration, Disclosure, and Academic Blind Spots",
+        "url": "https://arxiv.org/pdf/2606.12439",
+        "source": "web search",
+        "summary": "An academic position paper argues that GEO introduces underexamined risks around market concentration and lack of disclosure, calling for governance frameworks to address these gaps. Enterprise SEO teams pursuing GEO at scale should be aware of the emerging regulatory and ethical considerations flagged here.",
         "relevance": 3
       },
       {
-        "title": "Block AI Training, Not AI Search",
-        "url": "https://shiflett.org/blog/2026/block-ai-training",
-        "source": "Hacker News",
-        "summary": "The post argues that publishers should distinguish between blocking AI training crawlers and blocking AI search crawlers, since the two serve different purposes and blanket blocks can harm AI search visibility. This distinction is directly relevant for enterprise SEOs managing robots.txt and crawler policies.",
+        "title": "D2C brands shift to generative engine optimization for AI",
+        "url": "https://www.newsbytesapp.com/news/business/d2c-brands-shift-to-generative-engine-optimization-for-ai/tldr",
+        "source": "web search",
+        "summary": "The piece reports that direct-to-consumer brands are actively reallocating effort toward generative engine optimization as AI search reshapes discovery channels. The trend has parallel implications for travel and cruise brands competing for visibility in AI-generated itinerary and recommendation answers.",
         "relevance": 3
       }
     ]
