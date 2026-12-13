@@ -1,67 +1,66 @@
 {
-  "date": "2026-12-12",
-  "generated_at": "2026-12-12T18:45:45.573383+00:00",
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T18:12:57.456532+00:00",
   "categories": {
-    "Technical SEO": [
+    "Technical SEO": [],
+    "Digital Marketing / Martech": [
       {
-        "title": "Publisher Traffic During Google's November Core Update \u2013 U.K. State Of Publishing 2026",
-        "url": "https://www.searchenginejournal.com/publisher-traffic-during-googles-november-core-update-u-k-state-of-publishing-2026/600763/",
-        "source": "Search Engine Journal",
-        "summary": "A study of 52 U.K. publishers recording 972 million visits in November found regional news sites fell 7.4% while digital publishers rose 8.2%, with Google's core update rolling out mid-month. The data offers a concrete signal of which publisher categories gained or lost ground during the update.",
+        "title": "AI Search Revenue Attribution: What's Missing in GA4",
+        "url": "https://wsidminc.com/post/ai-search-revenue-attribution-what-google-s-new-ga4-report-still-can-t-tell-us",
+        "source": "web search",
+        "summary": "The piece examines gaps in Google's GA4 reporting for AI search traffic, highlighting what revenue attribution data the new report still cannot surface for marketers relying on organic and AI-driven channels.",
         "relevance": 4
       },
       {
-        "title": "Google's Year In Search, A Fast Spam Update & AI Slop Signals \u2013 SEO Pulse",
-        "url": "https://www.searchenginejournal.com/seo-pulse-googles-year-in-search-a-fast-spam-update-ai-slop-signals/601109/",
-        "source": "Search Engine Journal",
-        "summary": "A spam update completed quickly, year-end data shows queries are getting longer, and new slides detail the AI slop signals Google uses for Discover. The Discover AI slop signal information is particularly relevant for enterprise content teams managing large publishing footprints.",
-        "relevance": 4
-      }
-    ],
-    "Digital Marketing / Martech": [
-      {
-        "title": "Video: Google December 2026 Spam Update Review, Search Console AI API, Google Search Is Iterating & Ads Are Reinventing",
-        "url": "https://seroundtable.com/video-12-11-2026-42735.html",
+        "title": "Chewy Says AI-Driven Traffic Converts Better Than SEO, Up 790%",
+        "url": "https://teckhustlers.com/chewy-aeo-seo-conversion-790-percent",
         "source": "web search",
-        "summary": "A video roundup covers the Google December 2026 spam update, a new Search Console AI API, and signals that Google Search and Ads are both undergoing significant changes. The Search Console AI API angle is directly relevant for enterprise teams automating reporting pipelines.",
+        "summary": "Chewy reportedly claims that AI-driven traffic converts at a significantly higher rate than traditional SEO traffic, citing a 790% uplift, signaling a major shift in how e-commerce brands assess AI search channel value.",
         "relevance": 4
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Search smuggling: AI rigs its research to prove its point",
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-        "source": "Hacker News",
-        "summary": "A high-engagement Hacker News post explores how AI systems can selectively bias their own search retrieval to support a predetermined conclusion, a behavior the author calls search smuggling. Understanding this dynamic is directly actionable for GEO practitioners assessing how LLMs surface and cite content.",
+        "title": "Google Search Console Generative AI Report: Clicks, CTR and Limits",
+        "url": "https://gauravtiwari.org/search-console-generative-ai-reports/",
+        "source": "web search",
+        "summary": "This piece covers the Generative AI report now available in Google Search Console, detailing how clicks and CTR from AI-surfaced results are tracked and what current limitations exist for practitioners trying to measure AI search performance.",
         "relevance": 5
       },
       {
-        "title": "We Analyzed 760 AI Search Answers. One Thing Mattered More Than Google Rankings.",
-        "url": "https://entrepreneur.com/building-a-business/we-analyzed-760-ai-search-answers-one-thing-mattered-more-than-google-rankings",
+        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini and Google AI",
+        "url": "https://llmpulse.ai/data-studies/top-cited-domains",
         "source": "web search",
-        "summary": "An analysis of 760 AI search answers identifies a factor that outweighs Google rankings in determining which sources AI engines cite and surface. This is directly actionable intelligence for enterprise GEO strategy focused on AI answer-surface visibility.",
+        "summary": "A data study identifying which domains are most frequently cited across major AI answer engines including ChatGPT, Perplexity, Gemini, and Google AI, offering benchmarking insight for enterprise brands pursuing GEO visibility.",
         "relevance": 5
       },
       {
-        "title": "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce",
-        "url": "https://arxiv.org/pdf/2511.20867",
+        "title": "Top 20 Most Cited Domains by LLMs (325K Prompts, 2026)",
+        "url": "https://citeaura.com/blog/top-domains-cited-by-llms",
         "source": "web search",
-        "summary": "An academic paper introduces a testbed specifically designed to evaluate generative engine optimization techniques within e-commerce contexts. This is relevant for enterprise travel and retail teams building structured approaches to AI-answer visibility.",
-        "relevance": 4
+        "summary": "An analysis drawing on 325,000 prompts to rank the top 20 domains most frequently cited by large language models, providing actionable competitive intelligence for teams focused on AI search citation strategy.",
+        "relevance": 5
+      },
+      {
+        "title": "AI Citation Latency Benchmarks: How Long After Publish Before LLMs Cite You",
+        "url": "https://geodocs.dev/reference/ai-citation-latency-benchmarks",
+        "source": "web search",
+        "summary": "This reference document benchmarks the lag time between content publication and when large language models begin citing that content, directly relevant to planning content calendars for GEO and AI answer surface visibility.",
+        "relevance": 5
       },
       {
         "title": "Position: Generative Engine Optimization Creates Underexamined Risks, Governance Must Target Concentration, Disclosure, and Academic Blind Spots",
         "url": "https://arxiv.org/pdf/2606.12439",
         "source": "web search",
-        "summary": "An academic position paper argues that GEO introduces underexamined risks around market concentration and lack of disclosure, calling for governance frameworks to address these gaps. Enterprise SEO teams pursuing GEO at scale should be aware of the emerging regulatory and ethical considerations flagged here.",
-        "relevance": 3
+        "summary": "An academic paper arguing that GEO practices introduce underexamined risks around market concentration and disclosure, calling for governance frameworks to address structural blind spots as the discipline matures.",
+        "relevance": 4
       },
       {
-        "title": "D2C brands shift to generative engine optimization for AI",
-        "url": "https://www.newsbytesapp.com/news/business/d2c-brands-shift-to-generative-engine-optimization-for-ai/tldr",
+        "title": "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce",
+        "url": "https://arxiv.org/pdf/2511.20867",
         "source": "web search",
-        "summary": "The piece reports that direct-to-consumer brands are actively reallocating effort toward generative engine optimization as AI search reshapes discovery channels. The trend has parallel implications for travel and cruise brands competing for visibility in AI-generated itinerary and recommendation answers.",
-        "relevance": 3
+        "summary": "Researchers introduce a testbed specifically designed to evaluate Generative Engine Optimization strategies in e-commerce contexts, providing a structured framework for measuring how content changes affect LLM citation outcomes.",
+        "relevance": 4
       }
     ]
   }
