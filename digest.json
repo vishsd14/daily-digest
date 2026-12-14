@@ -1,65 +1,87 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-13T18:12:57.456532+00:00",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T19:53:22.100488+00:00",
   "categories": {
-    "Technical SEO": [],
-    "Digital Marketing / Martech": [
+    "Technical SEO": [
       {
-        "title": "AI Search Revenue Attribution: What's Missing in GA4",
-        "url": "https://wsidminc.com/post/ai-search-revenue-attribution-what-google-s-new-ga4-report-still-can-t-tell-us",
-        "source": "web search",
-        "summary": "The piece examines gaps in Google's GA4 reporting for AI search traffic, highlighting what revenue attribution data the new report still cannot surface for marketers relying on organic and AI-driven channels.",
+        "title": "Google's John Mueller On What's Not Genuinely Useful Programmatic Content",
+        "url": "https://www.seroundtable.com/google-programmatic-content-42749.html",
+        "source": "Search Engine Roundtable",
+        "summary": "John Mueller clarified what does not qualify as genuinely useful programmatic content, giving the example of combining three public web databases instead of two and adding an LLM interpretation layer on top of every page. This guidance is directly relevant to enterprise sites using AI-generated or templated content at scale.",
+        "relevance": 5
+      },
+      {
+        "title": "4 In 5 Sites On Vibe-Coding Platforms Miss Core Web Vitals",
+        "url": "https://www.searchenginejournal.com/vibe-coding-platforms-core-web-vitals/601593/",
+        "source": "Search Engine Journal",
+        "summary": "A study found that sites built on vibe-coding platforms passed Core Web Vitals far less often than similarly popular sites based on Android field data. Enterprise teams evaluating AI-assisted development tools should factor in CWV compliance risks before deployment.",
         "relevance": 4
       },
       {
-        "title": "Chewy Says AI-Driven Traffic Converts Better Than SEO, Up 790%",
-        "url": "https://teckhustlers.com/chewy-aeo-seo-conversion-790-percent",
-        "source": "web search",
-        "summary": "Chewy reportedly claims that AI-driven traffic converts at a significantly higher rate than traditional SEO traffic, citing a 790% uplift, signaling a major shift in how e-commerce brands assess AI search channel value.",
+        "title": "Google UGC Fresh Data Program: Creator Profiles and Adds Peer-to-Peer Q&A",
+        "url": "https://www.seroundtable.com/google-ugc-fresh-data-program-updated-42752.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Google updated the UGC Fresh Data Program eligibility criteria, adding optional public creator profile pages for forum and Q&A platforms, peer-to-peer Q&A under content focus, and QAPage structured data with upvoteCount and answerCount as new examples. Travel and cruise sites running community or Q&A features should review their structured data implementation against these updated requirements.",
+        "relevance": 4
+      },
+      {
+        "title": "Hidden Google AI Overview Link Parameter Code Elements?",
+        "url": "https://www.seroundtable.com/google-ai-overview-link-parameters-42753.html",
+        "source": "Search Engine Roundtable",
+        "summary": "An SEO discovered an AI Overview exposing internal parameter or code elements that should normally be hidden, including values such as multiple_users, single_user, and should_be_linked set to True. The finding offers a rare technical glimpse into how Google may be structuring citation and linking logic inside AI Overviews.",
+        "relevance": 4
+      },
+      {
+        "title": "Google Takes Another Swing at SerpApi With Amended Scraping Lawsuit",
+        "url": "https://www.seroundtable.com/google-vs-serpapi-lawsuit-ammend-42756.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Google filed a Second Amended Complaint on December 10, 2026, alleging that SerpApi violated the DMCA by bypassing its SearchGuard anti-scraping protections. Enterprise SEO teams using third-party SERP data APIs should monitor this case as an outcome could affect data pipeline tooling.",
+        "relevance": 3
+      }
+    ],
+    "Digital Marketing / Martech": [
+      {
+        "title": "Dark Traffic Test: GA4 Gave Claude, Slack and Vimeo No Referral Credit",
+        "url": "https://www.searchenginejournal.com/dark-traffic-test-ga4-claude-slack-vimeo/601568/",
+        "source": "Search Engine Journal",
+        "summary": "A controlled test found that GA4 showed many sessions as direct or unknown and never credited one AI assistant or several other platforms with referral traffic. This directly impacts enterprise attribution models for organic and AI-driven traffic.",
+        "relevance": 5
+      },
+      {
+        "title": "The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants",
+        "url": "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/",
+        "source": "Search Engine Journal",
+        "summary": "A controlled test across ChatGPT, Claude, Gemini, Copilot, and Codex on web, desktop, and iPhone apps found that GA4 misclassified the majority of AI assistant clicks as direct traffic. Enterprise SEO and GEO teams relying on GA4 alone are likely significantly undercounting AI-driven visits.",
+        "relevance": 5
+      },
+      {
+        "title": "You Should Build Your Own Knowledge Graph: 6 SEO Benefits Without A Vendor",
+        "url": "https://www.searchenginejournal.com/benefits-of-private-knowledge-graphs-for-seo/597203/",
+        "source": "Search Engine Journal",
+        "summary": "The article argues that maintaining a private knowledge graph allows teams to keep entity hubs current, reduce duplicate pages, and push fact updates across a site without depending on a vendor. This is directly relevant to enterprise travel and automotive sites managing large, interconnected content inventories.",
         "relevance": 4
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Google Search Console Generative AI Report: Clicks, CTR and Limits",
-        "url": "https://gauravtiwari.org/search-console-generative-ai-reports/",
-        "source": "web search",
-        "summary": "This piece covers the Generative AI report now available in Google Search Console, detailing how clicks and CTR from AI-surfaced results are tracked and what current limitations exist for practitioners trying to measure AI search performance.",
+        "title": "Study: The Opportunity in AI Citations",
+        "url": "https://moz.com/blog/study-opportunity-ai-citations",
+        "source": "Moz",
+        "summary": "An analysis of 10,000 prompts across ChatGPT, Gemini, and AI Mode examines which domains get cited, why citation patterns differ across engines, and where the strongest AI visibility opportunities exist. This is directly actionable for enterprise GEO strategy across multiple AI answer surfaces.",
         "relevance": 5
       },
       {
-        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini and Google AI",
-        "url": "https://llmpulse.ai/data-studies/top-cited-domains",
-        "source": "web search",
-        "summary": "A data study identifying which domains are most frequently cited across major AI answer engines including ChatGPT, Perplexity, Gemini, and Google AI, offering benchmarking insight for enterprise brands pursuing GEO visibility.",
-        "relevance": 5
+        "title": "Google AI Mode Can Read Aloud AI-Answers With Speaker Icon",
+        "url": "https://www.seroundtable.com/google-ai-mode-speaker-icon-42737.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Google is testing a speaker icon in AI Mode that reads the AI-generated response aloud, mirroring similar functionality already present in AI Overviews. For enterprise content teams, this signals that AI-answer surfaces are expanding into audio delivery, which may affect how answers are structured and consumed.",
+        "relevance": 3
       },
       {
-        "title": "Top 20 Most Cited Domains by LLMs (325K Prompts, 2026)",
-        "url": "https://citeaura.com/blog/top-domains-cited-by-llms",
-        "source": "web search",
-        "summary": "An analysis drawing on 325,000 prompts to rank the top 20 domains most frequently cited by large language models, providing actionable competitive intelligence for teams focused on AI search citation strategy.",
-        "relevance": 5
-      },
-      {
-        "title": "AI Citation Latency Benchmarks: How Long After Publish Before LLMs Cite You",
-        "url": "https://geodocs.dev/reference/ai-citation-latency-benchmarks",
-        "source": "web search",
-        "summary": "This reference document benchmarks the lag time between content publication and when large language models begin citing that content, directly relevant to planning content calendars for GEO and AI answer surface visibility.",
-        "relevance": 5
-      },
-      {
-        "title": "Position: Generative Engine Optimization Creates Underexamined Risks, Governance Must Target Concentration, Disclosure, and Academic Blind Spots",
-        "url": "https://arxiv.org/pdf/2606.12439",
-        "source": "web search",
-        "summary": "An academic paper arguing that GEO practices introduce underexamined risks around market concentration and disclosure, calling for governance frameworks to address structural blind spots as the discipline matures.",
-        "relevance": 4
-      },
-      {
-        "title": "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce",
-        "url": "https://arxiv.org/pdf/2511.20867",
-        "source": "web search",
-        "summary": "Researchers introduce a testbed specifically designed to evaluate Generative Engine Optimization strategies in e-commerce contexts, providing a structured framework for measuring how content changes affect LLM citation outcomes.",
+        "title": "New Research: AI Recommends Just 1 in 7 Brands It Mentions",
+        "url": "https://prnewswire.com/news-releases/new-research-ai-recommends-just-1-in-7-brands-it-mentions-302966627.html",
+        "source": "PR Newswire",
+        "summary": "New research indicates that AI systems recommend only one in seven brands they mention, highlighting a meaningful gap between brand visibility and brand endorsement in AI-generated answers. Enterprise travel and automotive brands appearing in AI surfaces should audit whether mentions translate to recommendations.",
         "relevance": 4
       }
     ]
