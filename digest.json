@@ -1,87 +1,129 @@
 {
-  "date": "2026-12-14",
-  "generated_at": "2026-12-14T19:53:22.100488+00:00",
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T23:38:59.282371+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "Google's John Mueller On What's Not Genuinely Useful Programmatic Content",
-        "url": "https://www.seroundtable.com/google-programmatic-content-42749.html",
+        "title": "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
+        "url": "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html",
         "source": "Search Engine Roundtable",
-        "summary": "John Mueller clarified what does not qualify as genuinely useful programmatic content, giving the example of combining three public web databases instead of two and adding an LLM interpretation layer on top of every page. This guidance is directly relevant to enterprise sites using AI-generated or templated content at scale.",
+        "summary": "Microsoft Bing is introducing Temporary AI preferences in Bing Webmaster Tools, described as the first step in new AI controls that Bing, Google, and others announced in October. This gives site owners an early mechanism to influence how their content appears in AI-powered search experiences.",
         "relevance": 5
       },
       {
-        "title": "4 In 5 Sites On Vibe-Coding Platforms Miss Core Web Vitals",
-        "url": "https://www.searchenginejournal.com/vibe-coding-platforms-core-web-vitals/601593/",
+        "title": "Similarweb: Search Engine Visits Stable With Average Page Views Up 5%",
+        "url": "https://www.seroundtable.com/search-usage-report-42757.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Similarweb data shows global search engine audiences have remained relatively stable over three years, while average pages viewed per visit increased by 5%. Zero-click searches now account for 65% of all queries, underscoring the growing importance of on-SERP visibility strategies.",
+        "relevance": 5
+      },
+      {
+        "title": "Google Updates Rater Guidelines With New Multi-Part Query Framework",
+        "url": "https://www.searchenginejournal.com/google-updates-rater-guidelines-with-new-multi-part-query-framework/601642/",
         "source": "Search Engine Journal",
-        "summary": "A study found that sites built on vibe-coding platforms passed Core Web Vitals far less often than similarly popular sites based on Android field data. Enterprise teams evaluating AI-assisted development tools should factor in CWV compliance risks before deployment.",
-        "relevance": 4
+        "summary": "Google has updated its Search Quality Rater Guidelines to introduce a new framework for understanding and evaluating relevance across multi-part queries. Changes to rater guidelines often signal upcoming shifts in how Google ranks content, making this directly relevant for enterprise content strategy.",
+        "relevance": 5
       },
       {
-        "title": "Google UGC Fresh Data Program: Creator Profiles and Adds Peer-to-Peer Q&A",
-        "url": "https://www.seroundtable.com/google-ugc-fresh-data-program-updated-42752.html",
+        "title": "Google Job Search Spam & Fraud",
+        "url": "https://www.seroundtable.com/google-job-search-spam-42762.html",
         "source": "Search Engine Roundtable",
-        "summary": "Google updated the UGC Fresh Data Program eligibility criteria, adding optional public creator profile pages for forum and Q&A platforms, peer-to-peer Q&A under content focus, and QAPage structured data with upvoteCount and answerCount as new examples. Travel and cruise sites running community or Q&A features should review their structured data implementation against these updated requirements.",
-        "relevance": 4
+        "summary": "Fraudsters are reportedly exploiting Google Job Search by using subdomains to impersonate legitimate companies, then leveraging the Google Indexing API for rapid indexation before redirecting users to ad arbitrage or sweepstakes sites. This highlights ongoing indexation and spam integrity risks relevant to enterprise sites using structured data for jobs.",
+        "relevance": 3
       },
       {
-        "title": "Hidden Google AI Overview Link Parameter Code Elements?",
-        "url": "https://www.seroundtable.com/google-ai-overview-link-parameters-42753.html",
-        "source": "Search Engine Roundtable",
-        "summary": "An SEO discovered an AI Overview exposing internal parameter or code elements that should normally be hidden, including values such as multiple_users, single_user, and should_be_linked set to True. The finding offers a rare technical glimpse into how Google may be structuring citation and linking logic inside AI Overviews.",
-        "relevance": 4
+        "title": "Cloudflare Will Tell AI Services Which Pages You Have - On By Default From Jan. 15",
+        "url": "https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/",
+        "source": "Search Engine Journal",
+        "summary": "Starting January 15, Cloudflare will default to sharing a site's page inventory with AI crawlers, specifically helping AI services discover pages that few external links point to. Enterprise site owners using Cloudflare should audit this setting before the default activation date.",
+        "relevance": 5
       },
       {
-        "title": "Google Takes Another Swing at SerpApi With Amended Scraping Lawsuit",
-        "url": "https://www.seroundtable.com/google-vs-serpapi-lawsuit-ammend-42756.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google filed a Second Amended Complaint on December 10, 2026, alleging that SerpApi violated the DMCA by bypassing its SearchGuard anti-scraping protections. Enterprise SEO teams using third-party SERP data APIs should monitor this case as an outcome could affect data pipeline tooling.",
+        "title": "Google Search Profiles Go Worldwide - Claim Yours & Track Social Content In Search Console",
+        "url": "https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/",
+        "source": "Search Engine Journal",
+        "summary": "Google Search Profiles have launched globally, allowing brands to claim profiles and use Search Console data to identify which social posts are driving search traffic. This creates a new visibility and measurement layer for enterprise brands managing content across organic and social channels.",
         "relevance": 3
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "Dark Traffic Test: GA4 Gave Claude, Slack and Vimeo No Referral Credit",
-        "url": "https://www.searchenginejournal.com/dark-traffic-test-ga4-claude-slack-vimeo/601568/",
-        "source": "Search Engine Journal",
-        "summary": "A controlled test found that GA4 showed many sessions as direct or unknown and never credited one AI assistant or several other platforms with referral traffic. This directly impacts enterprise attribution models for organic and AI-driven traffic.",
+        "title": "Proving AI's Marketing Impact When Referral Data Disappears",
+        "url": "https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/",
+        "source": "MarTech",
+        "summary": "As AI-driven search reduces referral attribution data, the article outlines a combined measurement approach using customer surveys, branded search spikes, and visibility tracking to demonstrate AI search impact. This is directly relevant for enterprise SEO teams needing to defend GEO investment without clean referral data.",
         "relevance": 5
       },
       {
-        "title": "The Tracking Gaps And Pitfalls Of GEO: GA4 Missed 18 Of 24 Clicks From AI Assistants",
-        "url": "https://www.searchenginejournal.com/the-tracking-gaps-and-pitfalls-of-geo-ga4-missed-18-of-24-clicks-from-ai-assistants/599199/",
+        "title": "AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says",
+        "url": "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
         "source": "Search Engine Journal",
-        "summary": "A controlled test across ChatGPT, Claude, Gemini, Copilot, and Codex on web, desktop, and iPhone apps found that GA4 misclassified the majority of AI assistant clicks as direct traffic. Enterprise SEO and GEO teams relying on GA4 alone are likely significantly undercounting AI-driven visits.",
+        "summary": "Retailer Lovesac reports that AI assistants advised shoppers to delay purchases and wait for a sale, contributing to a decline in online sales, and the company undertook a site revision partly aimed at AI search. This is a live commercial case study of AI answer surfaces directly affecting conversion in e-commerce, with implications for travel and retail brands.",
         "relevance": 5
       },
       {
-        "title": "You Should Build Your Own Knowledge Graph: 6 SEO Benefits Without A Vendor",
-        "url": "https://www.searchenginejournal.com/benefits-of-private-knowledge-graphs-for-seo/597203/",
+        "title": "Who Owns AI Search And How To Rethink Marketing Roles",
+        "url": "https://www.searchenginejournal.com/who-owns-ai-search-and-how-to-rethink-marketing-budgets/597922/",
         "source": "Search Engine Journal",
-        "summary": "The article argues that maintaining a private knowledge graph allows teams to keep entity hubs current, reduce duplicate pages, and push fact updates across a site without depending on a vendor. This is directly relevant to enterprise travel and automotive sites managing large, interconnected content inventories.",
+        "summary": "The piece argues that AI search visibility has no clear owner on most marketing teams and proposes a structural fix that does not require adding headcount or abandoning existing SEO programs. Relevant for enterprise SEO managers making the case for GEO ownership within their organization.",
+        "relevance": 4
+      },
+      {
+        "title": "LLM Citation Volatility: What It Tells Marketers",
+        "url": "https://blog.hubspot.com/marketing/llm-citation-volatility",
+        "source": "Marketing",
+        "summary": "The article examines how unstable LLM citation patterns are and what that volatility signals for marketers trying to earn and maintain visibility in AI-generated answers. Understanding citation volatility is foundational for enterprise GEO measurement and content strategy.",
+        "relevance": 4
+      },
+      {
+        "title": "State Of Agentic AEO For 2027: What's Scaling & What's Stalling",
+        "url": "https://www.searchenginejournal.com/state-of-agentic-aeo-for-2027-whats-scaling-whats-stalling-recap/600026/",
+        "source": "Search Engine Journal",
+        "summary": "Conductor's Shannon Vize and AJ Kieffer outline which agentic answer engine optimization signals are gaining traction heading into 2027 and which remain stuck, noting that standard weekly search reports can miss whether a brand made an AI buyer shortlist. The recap offers a practical benchmark for enterprise AEO program planning.",
         "relevance": 4
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Study: The Opportunity in AI Citations",
-        "url": "https://moz.com/blog/study-opportunity-ai-citations",
-        "source": "Moz",
-        "summary": "An analysis of 10,000 prompts across ChatGPT, Gemini, and AI Mode examines which domains get cited, why citation patterns differ across engines, and where the strongest AI visibility opportunities exist. This is directly actionable for enterprise GEO strategy across multiple AI answer surfaces.",
+        "title": "Google AI Overviews External Links Drops To 15%",
+        "url": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Google AI Overviews are now including external links in only 15% of instances, a significant reduction that directly impacts referral traffic potential for publishers and enterprise sites optimizing for AI answer inclusion. This data point is critical for recalibrating GEO ROI expectations.",
         "relevance": 5
       },
       {
-        "title": "Google AI Mode Can Read Aloud AI-Answers With Speaker Icon",
-        "url": "https://www.seroundtable.com/google-ai-mode-speaker-icon-42737.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google is testing a speaker icon in AI Mode that reads the AI-generated response aloud, mirroring similar functionality already present in AI Overviews. For enterprise content teams, this signals that AI-answer surfaces are expanding into audio delivery, which may affect how answers are structured and consumed.",
-        "relevance": 3
+        "title": "Google's December 2026 Core Update & New AI Search Data: What Businesses Need to Know",
+        "url": "https://befoundonline.com/blog/google-december-2026-core-spam-update-ai-search-data",
+        "source": "web search",
+        "summary": "This post covers the December 2026 Google core update alongside new AI search data, providing a combined view of algorithm changes and their effect on AI-driven search results. Enterprise SEO teams managing sites through the update window will find this a useful orientation piece.",
+        "relevance": 5
       },
       {
-        "title": "New Research: AI Recommends Just 1 in 7 Brands It Mentions",
-        "url": "https://prnewswire.com/news-releases/new-research-ai-recommends-just-1-in-7-brands-it-mentions-302966627.html",
-        "source": "PR Newswire",
-        "summary": "New research indicates that AI systems recommend only one in seven brands they mention, highlighting a meaningful gap between brand visibility and brand endorsement in AI-generated answers. Enterprise travel and automotive brands appearing in AI surfaces should audit whether mentions translate to recommendations.",
+        "title": "Brand Sites' Share of ChatGPT Links Fell to 40% in November, Answerburst AI Visibility Report Finds",
+        "url": "https://globenewswire.com/news-release/2026/12/14/3420625/0/en/brand-sites-share-of-chatgpt-links-fell-to-40-in-november-answerburst-ai-visibility-report-finds.html",
+        "source": "web search",
+        "summary": "According to the Answerburst AI Visibility Report, brand-owned sites accounted for 40% of ChatGPT links in November, down from prior periods, suggesting third-party and media sources are capturing a larger share of AI citations. This benchmark is actionable for enterprise brands auditing their ChatGPT citation share.",
+        "relevance": 5
+      },
+      {
+        "title": "I Spent $0.12 on DataForSEO to Inspect ChatGPT's Background Searches (With Node Script)",
+        "url": "https://dev.to/cooleryu/i-spent-012-on-dataforseo-to-inspect-chatgpts-background-searches-with-node-script-3pk7",
+        "source": "web search",
+        "summary": "A practitioner shares a low-cost method using DataForSEO and a Node script to surface the background web searches ChatGPT performs when answering queries. The methodology offers a practical technique for enterprise GEO teams trying to understand which queries and sources ChatGPT is drawing from.",
+        "relevance": 4
+      },
+      {
+        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini & Google AI",
+        "url": "https://llmpulse.ai/data-studies/top-cited-domains",
+        "source": "web search",
+        "summary": "LLM Pulse publishes a cross-platform data study showing which domains receive the most citations across ChatGPT, Perplexity, Gemini, and Google AI. Enterprise SEO and GEO teams can use this as a competitive benchmarking reference for citation share analysis.",
+        "relevance": 4
+      },
+      {
+        "title": "AI Citation Latency Benchmarks: How Long After Publish Before LLMs Cite You",
+        "url": "https://geodocs.dev/reference/ai-citation-latency-benchmarks",
+        "source": "web search",
+        "summary": "This reference document benchmarks the lag time between when content is published and when LLMs begin citing it, a key operational metric for GEO content planning and freshness strategy. Understanding citation latency helps enterprise teams set realistic timelines for new content to gain AI visibility.",
         "relevance": 4
       }
     ]
