@@ -1,129 +1,109 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-15T23:38:59.282371+00:00",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T14:45:16.106924+00:00",
   "categories": {
     "Technical SEO": [
+      {
+        "title": "Google Analytics Search Console Generative AI Report Now Live",
+        "url": "https://www.seroundtable.com/google-analytics-search-console-generative-ai-report-live-42777.html",
+        "source": "Search Engine Roundtable",
+        "summary": "The Generative AI report from Google Search Console has finished rolling out inside Google Analytics and now appears to be live for most or all users. This gives SEOs a native way to track AI-driven search visibility directly within their analytics platform.",
+        "relevance": 5
+      },
+      {
+        "title": "Google Sent A Smaller Share Of Verified Bot Traffic In 2026",
+        "url": "https://www.searchenginejournal.com/google-verified-bot-traffic-share-2026/601714/",
+        "source": "Search Engine Journal",
+        "summary": "Year-end bot traffic data shows Google accounted for a smaller share of verified bot traffic in 2026, while search crawlers and AI training crawlers reached comparable traffic shares. The finding has direct implications for crawl budget planning and bot management on large enterprise sites.",
+        "relevance": 5
+      },
       {
         "title": "Bing Webmaster Tools Rolls Out Temporary AI Preferences",
         "url": "https://www.seroundtable.com/bing-webmaster-tools-temporary-ai-preferences-42774.html",
         "source": "Search Engine Roundtable",
-        "summary": "Microsoft Bing is introducing Temporary AI preferences in Bing Webmaster Tools, described as the first step in new AI controls that Bing, Google, and others announced in October. This gives site owners an early mechanism to influence how their content appears in AI-powered search experiences.",
-        "relevance": 5
-      },
-      {
-        "title": "Similarweb: Search Engine Visits Stable With Average Page Views Up 5%",
-        "url": "https://www.seroundtable.com/search-usage-report-42757.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Similarweb data shows global search engine audiences have remained relatively stable over three years, while average pages viewed per visit increased by 5%. Zero-click searches now account for 65% of all queries, underscoring the growing importance of on-SERP visibility strategies.",
-        "relevance": 5
-      },
-      {
-        "title": "Google Updates Rater Guidelines With New Multi-Part Query Framework",
-        "url": "https://www.searchenginejournal.com/google-updates-rater-guidelines-with-new-multi-part-query-framework/601642/",
-        "source": "Search Engine Journal",
-        "summary": "Google has updated its Search Quality Rater Guidelines to introduce a new framework for understanding and evaluating relevance across multi-part queries. Changes to rater guidelines often signal upcoming shifts in how Google ranks content, making this directly relevant for enterprise content strategy.",
-        "relevance": 5
-      },
-      {
-        "title": "Google Job Search Spam & Fraud",
-        "url": "https://www.seroundtable.com/google-job-search-spam-42762.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Fraudsters are reportedly exploiting Google Job Search by using subdomains to impersonate legitimate companies, then leveraging the Google Indexing API for rapid indexation before redirecting users to ad arbitrage or sweepstakes sites. This highlights ongoing indexation and spam integrity risks relevant to enterprise sites using structured data for jobs.",
-        "relevance": 3
+        "summary": "Microsoft Bing has introduced Temporary AI preferences inside Bing Webmaster Tools, described as the first step in new AI controls that Bing, Google, and other platforms announced in October. This gives site owners an early mechanism to manage how their content is used in AI-generated responses.",
+        "relevance": 4
       },
       {
         "title": "Cloudflare Will Tell AI Services Which Pages You Have - On By Default From Jan. 15",
         "url": "https://www.searchenginejournal.com/cloudflare-will-tell-ai-services-which-pages-you-have-on-by-default-from-jan-15/600864/",
         "source": "Search Engine Journal",
-        "summary": "Starting January 15, Cloudflare will default to sharing a site's page inventory with AI crawlers, specifically helping AI services discover pages that few external links point to. Enterprise site owners using Cloudflare should audit this setting before the default activation date.",
-        "relevance": 5
+        "summary": "Starting January 15, Cloudflare will automatically share a site's page inventory with AI crawlers by default, addressing the problem that AI services rarely discover pages that few other sites link to. Enterprise site owners using Cloudflare should audit this setting before the default activates.",
+        "relevance": 4
       },
       {
-        "title": "Google Search Profiles Go Worldwide - Claim Yours & Track Social Content In Search Console",
+        "title": "Google's Rajan Patel Confirms Improving Quality Of AI Overviews",
+        "url": "https://www.seroundtable.com/google-confirms-improving-quality-of-ai-overviews-42776.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Google VP of Engineering Rajan Patel confirmed that Google made numerous quality improvements to AI Overview answers over the past year, including showing far fewer self-promoting vendor listicles in AI responses than a year ago. The shift signals a tightening quality bar for the type of content that surfaces in AI Overviews.",
+        "relevance": 4
+      },
+      {
+        "title": "Google Search Profiles Go Worldwide - Claim Yours and Track Social Content In Search Console",
         "url": "https://www.searchenginejournal.com/google-search-profiles-go-worldwide-claim-yours-track-social-content-in-search-console/597449/",
         "source": "Search Engine Journal",
-        "summary": "Google Search Profiles have launched globally, allowing brands to claim profiles and use Search Console data to identify which social posts are driving search traffic. This creates a new visibility and measurement layer for enterprise brands managing content across organic and social channels.",
+        "summary": "Google Search Profiles have launched globally, and Search Console now surfaces data showing which social posts are driving traffic from Google. Enterprise teams can use this data to inform video, caption, and topic strategy for content that appears in Google search.",
         "relevance": 3
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "Proving AI's Marketing Impact When Referral Data Disappears",
-        "url": "https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/",
-        "source": "MarTech",
-        "summary": "As AI-driven search reduces referral attribution data, the article outlines a combined measurement approach using customer surveys, branded search spikes, and visibility tracking to demonstrate AI search impact. This is directly relevant for enterprise SEO teams needing to defend GEO investment without clean referral data.",
-        "relevance": 5
-      },
-      {
-        "title": "AI Assistants Told Shoppers To Wait For 40% Off, Lovesac Says",
-        "url": "https://www.searchenginejournal.com/ai-assistants-told-shoppers-to-wait-for-a-sale-lovesac-says/601613/",
-        "source": "Search Engine Journal",
-        "summary": "Retailer Lovesac reports that AI assistants advised shoppers to delay purchases and wait for a sale, contributing to a decline in online sales, and the company undertook a site revision partly aimed at AI search. This is a live commercial case study of AI answer surfaces directly affecting conversion in e-commerce, with implications for travel and retail brands.",
-        "relevance": 5
-      },
-      {
         "title": "Who Owns AI Search And How To Rethink Marketing Roles",
         "url": "https://www.searchenginejournal.com/who-owns-ai-search-and-how-to-rethink-marketing-budgets/597922/",
         "source": "Search Engine Journal",
-        "summary": "The piece argues that AI search visibility has no clear owner on most marketing teams and proposes a structural fix that does not require adding headcount or abandoning existing SEO programs. Relevant for enterprise SEO managers making the case for GEO ownership within their organization.",
+        "summary": "Most marketing teams currently have no designated owner for AI search visibility, and this piece outlines how to fix that gap without adding headcount or abandoning existing SEO programs. It is directly relevant to enterprise teams building out GEO ownership and budget structures.",
         "relevance": 4
       },
       {
         "title": "LLM Citation Volatility: What It Tells Marketers",
         "url": "https://blog.hubspot.com/marketing/llm-citation-volatility",
-        "source": "Marketing",
-        "summary": "The article examines how unstable LLM citation patterns are and what that volatility signals for marketers trying to earn and maintain visibility in AI-generated answers. Understanding citation volatility is foundational for enterprise GEO measurement and content strategy.",
+        "source": "HubSpot Marketing",
+        "summary": "The piece examines how inconsistent LLM citation behavior affects brand visibility across AI answer surfaces and what that volatility signals for content and measurement strategy. Understanding citation patterns is a core challenge for teams managing GEO alongside traditional SEO.",
         "relevance": 4
       },
       {
-        "title": "State Of Agentic AEO For 2027: What's Scaling & What's Stalling",
-        "url": "https://www.searchenginejournal.com/state-of-agentic-aeo-for-2027-whats-scaling-whats-stalling-recap/600026/",
-        "source": "Search Engine Journal",
-        "summary": "Conductor's Shannon Vize and AJ Kieffer outline which agentic answer engine optimization signals are gaining traction heading into 2027 and which remain stuck, noting that standard weekly search reports can miss whether a brand made an AI buyer shortlist. The recap offers a practical benchmark for enterprise AEO program planning.",
+        "title": "Proving AI's Marketing Impact When Referral Data Disappears",
+        "url": "https://martech.org/proving-ais-marketing-impact-when-referral-data-disappears/",
+        "source": "MarTech",
+        "summary": "As AI answer surfaces strip out referral data, the piece explains how to combine customer surveys, branded search spikes, and visibility tracking to attribute impact. This measurement challenge is especially acute for enterprise travel and e-commerce brands investing in GEO.",
         "relevance": 4
+      },
+      {
+        "title": "AI SEO Tip: Google AI Search Likes Fresh Evergreen Content",
+        "url": "https://www.searchenginejournal.com/ai-seo-tip-google-ai-search-likes-fresh-evergreen-content/601771/",
+        "source": "Search Engine Journal",
+        "summary": "The piece explains why evergreen articles that are regularly refreshed can appear in Google AI Overviews in under 24 hours of an update. This content freshness signal is a practical lever for enterprise content teams targeting AI answer surfaces.",
+        "relevance": 4
+      },
+      {
+        "title": "Why AEO Requires A Holistic Marketing Approach",
+        "url": "https://blog.hubspot.com/marketing/who-owns-aeo",
+        "source": "HubSpot Marketing",
+        "summary": "The article argues that Answer Engine Optimization cannot be siloed in an SEO team and instead requires cross-functional alignment across content, PR, and product. This organizational framing is relevant for enterprise teams building out AI-search programs.",
+        "relevance": 3
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Google AI Overviews External Links Drops To 15%",
-        "url": "https://www.seroundtable.com/google-ai-overviews-external-links-drop-42743.html",
+        "title": "ChatGPT Business Hub Guide Says Agents Can Publish Automatically",
+        "url": "https://www.searchenginejournal.com/chatgpt-business-hub-agents-publish-automatically/601707/",
+        "source": "Search Engine Journal",
+        "summary": "ChatGPT's Business Hub documentation now states that eligible agents can publish content automatically, and the guide also documents new entry routes for local businesses and site owners to gain visibility in ChatGPT. This is directly relevant for brands managing AI search presence across multiple properties.",
+        "relevance": 5
+      },
+      {
+        "title": "Microsoft Advertising: Why Do You Want To See Copilot Ads Metrics Broken Out",
+        "url": "https://www.seroundtable.com/microsoft-advertising-copilot-ads-broken-out-42755.html",
         "source": "Search Engine Roundtable",
-        "summary": "Google AI Overviews are now including external links in only 15% of instances, a significant reduction that directly impacts referral traffic potential for publishers and enterprise sites optimizing for AI answer inclusion. This data point is critical for recalibrating GEO ROI expectations.",
-        "relevance": 5
-      },
-      {
-        "title": "Google's December 2026 Core Update & New AI Search Data: What Businesses Need to Know",
-        "url": "https://befoundonline.com/blog/google-december-2026-core-spam-update-ai-search-data",
-        "source": "web search",
-        "summary": "This post covers the December 2026 Google core update alongside new AI search data, providing a combined view of algorithm changes and their effect on AI-driven search results. Enterprise SEO teams managing sites through the update window will find this a useful orientation piece.",
-        "relevance": 5
-      },
-      {
-        "title": "Brand Sites' Share of ChatGPT Links Fell to 40% in November, Answerburst AI Visibility Report Finds",
-        "url": "https://globenewswire.com/news-release/2026/12/14/3420625/0/en/brand-sites-share-of-chatgpt-links-fell-to-40-in-november-answerburst-ai-visibility-report-finds.html",
-        "source": "web search",
-        "summary": "According to the Answerburst AI Visibility Report, brand-owned sites accounted for 40% of ChatGPT links in November, down from prior periods, suggesting third-party and media sources are capturing a larger share of AI citations. This benchmark is actionable for enterprise brands auditing their ChatGPT citation share.",
-        "relevance": 5
-      },
-      {
-        "title": "I Spent $0.12 on DataForSEO to Inspect ChatGPT's Background Searches (With Node Script)",
-        "url": "https://dev.to/cooleryu/i-spent-012-on-dataforseo-to-inspect-chatgpts-background-searches-with-node-script-3pk7",
-        "source": "web search",
-        "summary": "A practitioner shares a low-cost method using DataForSEO and a Node script to surface the background web searches ChatGPT performs when answering queries. The methodology offers a practical technique for enterprise GEO teams trying to understand which queries and sources ChatGPT is drawing from.",
+        "summary": "Microsoft Ads Liaison Navah Hopkins asked advertisers to explain how broken-out Copilot Ads metrics would help campaign management, highlighting that neither Google nor Microsoft currently separates ad performance data within AI experiences such as Copilot or AI Overviews. The lack of segmented reporting is a measurability gap affecting any brand running ads alongside AI-answer surfaces.",
         "relevance": 4
       },
       {
-        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini & Google AI",
-        "url": "https://llmpulse.ai/data-studies/top-cited-domains",
-        "source": "web search",
-        "summary": "LLM Pulse publishes a cross-platform data study showing which domains receive the most citations across ChatGPT, Perplexity, Gemini, and Google AI. Enterprise SEO and GEO teams can use this as a competitive benchmarking reference for citation share analysis.",
-        "relevance": 4
-      },
-      {
-        "title": "AI Citation Latency Benchmarks: How Long After Publish Before LLMs Cite You",
-        "url": "https://geodocs.dev/reference/ai-citation-latency-benchmarks",
-        "source": "web search",
-        "summary": "This reference document benchmarks the lag time between when content is published and when LLMs begin citing it, a key operational metric for GEO content planning and freshness strategy. Understanding citation latency helps enterprise teams set realistic timelines for new content to gain AI visibility.",
+        "title": "Mastering Generative Engine Optimization in 2026: Full Guide",
+        "url": "https://searchengineland.com/mastering-generative-engine-optimization-in-2026-full-guide-469142",
+        "source": "Search Engine Land",
+        "snippet": "",
+        "summary": "Search Engine Land published a comprehensive guide covering GEO strategy for 2026, addressing how to improve brand visibility across AI-driven answer surfaces. The Search Engine Land provenance gives it stronger editorial credibility than the many thin guides in the raw pool.",
         "relevance": 4
       }
     ]
