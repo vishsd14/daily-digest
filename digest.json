@@ -1,109 +1,67 @@
 {
-  "date": "2026-12-19",
-  "generated_at": "2026-12-19T09:33:57.752189+00:00",
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:41:06.479830+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "Google December 2026 Core Update Has Completed Rolling Out",
-        "url": "https://www.seroundtable.com/google-december-2026-core-update-done-42784.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google's December 2026 broad core update finished rolling out on December 18, 2026 after 16 days, with the start date on December 2nd having gone unannounced until December 16th. Enterprise SEOs should audit ranking shifts now that the rollout is confirmed complete.",
+        "title": "2 Core Updates, A Rank Check Wall and GA4s AI Report",
+        "url": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
+        "source": "Search Engine Journal",
+        "summary": "Google's December core update finished on Dec. 18 with a January core update already announced, while a sign-in page is blocking some rank checks and AI search click data is now surfacing in GA4 reports.",
         "relevance": 5
-      },
-      {
-        "title": "Search News Buzz Video Recap: Google December Core Update Surprise, Preannounced January Core Update, Google Hits Scrapers On Page Four",
-        "url": "https://www.seroundtable.com/video-12-18-2026-42789.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google surprised the SEO community by announcing the December 2026 core update had already started on December 2nd, and then preannounced a January 2027 core update shortly after. The recap also covers Google targeting scrapers, giving enterprise teams early visibility into back-to-back algorithm cycles.",
-        "relevance": 5
-      },
-      {
-        "title": "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore",
-        "url": "https://www.seroundtable.com/martin-splitt-leaves-google-42794.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Martin Splitt, a key member of Google's Search Relations team and a primary technical SEO communicator, is leaving Google citing changes in leadership and the Search organization's attitude. His departure removes one of the most accessible public voices on crawling, rendering, and JavaScript SEO.",
-        "relevance": 4
-      },
-      {
-        "title": "Ecommerce SEO Checklist Prioritizes Crawlability as AI Overviews Require Indexed Pages",
-        "url": "https://globenewswire.com/news-release/2026/12/18/3424598/0/en/ecommerce-seo-checklist-prioritizes-crawlability-as-ai-overviews-require-indexed-pages.html",
-        "source": "GlobeNewswire",
-        "summary": "A newly published ecommerce SEO checklist emphasizes crawlability as a foundational requirement, noting that AI Overviews depend on pages being properly indexed. This directly connects technical crawl health to AI search visibility for large-scale sites.",
-        "relevance": 4
-      },
-      {
-        "title": "How to Audit Your Site for AI Search (GEO) in 2026: robots.txt AI Crawlers, llms.txt, and JSON-LD Schema",
-        "url": "https://dev.to/rileyfastdigital/how-to-audit-your-site-for-ai-search-geo-in-2026-robotstxt-ai-crawlers-llmstxt-and-json-ld-39ff",
-        "source": "DEV Community",
-        "summary": "This technical audit guide covers configuring robots.txt for AI crawlers, implementing llms.txt, and using JSON-LD schema to improve visibility in AI-driven search surfaces. Directly actionable for enterprise teams running GEO alongside traditional technical SEO.",
-        "relevance": 4
-      },
-      {
-        "title": "Level Up Your SEO Strategy with a Product Mindset - Whiteboard Friday",
-        "url": "https://moz.com/blog/seo-strategy-with-product-mindset-whiteboard-friday",
-        "source": "Moz",
-        "summary": "Gus Pelogia explains how enterprise SEOs can adopt a product mindset to get technical SEO work prioritized by development teams, using sprint planning, discovery meetings, and MVP-style project bundling. Relevant for large organizations where technical fixes frequently stall in engineering queues.",
-        "relevance": 3
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "3 AI Visibility Reports Measure 3 Different Things - None Show What Users Asked",
-        "url": "https://www.searchenginejournal.com/google-bing-chatgpt-count-ai-visibility-3-different-ways-none-show-the-prompt/600603/",
-        "source": "Search Engine Journal",
-        "summary": "Mixing Google clicks, Bing citations, and ChatGPT mentions produces skewed AI visibility reporting because each platform measures a fundamentally different signal, and none captures the actual user prompt. Enterprise teams building GEO measurement frameworks need platform-specific reporting logic.",
-        "relevance": 5
-      },
-      {
-        "title": "US State Of Publishing (Nov. 2026) - Search Isn't Dead Yet",
-        "url": "https://www.searchenginejournal.com/us-state-of-publishing-nov-2026-search-isnt-dead-yet/601746/",
-        "source": "Search Engine Journal",
-        "summary": "U.S. publishers grew daily visits by 9.4% in November 2026, driven by midterm election search demand, with broadcasters seeing the largest gains. The data counters narratives about organic search decline and is relevant context for content investment decisions.",
-        "relevance": 3
-      },
-      {
-        "title": "How Many Conversions Sell A Car - The PPC Measurement Question To Ask",
-        "url": "https://www.searchenginejournal.com/how-many-conversions-sell-a-car-the-ppc-measurement-question-to-ask/601361/",
-        "source": "Search Engine Journal",
-        "summary": "The article warns that automotive cost-per-lead metrics can drop while actual sales stall when Google Ads treats every form submission equally to a booked appointment. Relevant for automotive digital teams where paid and organic measurement frameworks intersect.",
+        "title": "European Parliament ditches Google for French search firm over privacy concerns",
+        "url": "https://www.politico.eu/article/european-parliament-ditches-google-for-french-search-engine/",
+        "source": "Hacker News",
+        "summary": "The European Parliament has switched away from Google Search in favour of a French search engine, citing privacy concerns \u2014 a move with potential implications for search market share and enterprise SEO channel diversification in Europe.",
         "relevance": 3
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Gemini Helium Now On Google AI Mode For Subscribers",
-        "url": "https://www.seroundtable.com/google-ai-mode-gemini-helium-42798.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google has upgraded AI Mode in Search to run on its latest model, Gemini Helium, available to Google AI Pro and Ultra subscribers. This model upgrade may affect the quality and sourcing behavior of AI Mode responses, with downstream implications for GEO content strategy.",
+        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini and Google AI",
+        "url": "https://llmpulse.ai/data-studies/top-cited-domains",
+        "source": "web search",
+        "summary": "A data study tracking which domains receive the most citations across major AI answer surfaces including ChatGPT, Perplexity, Gemini, and Google AI, offering a benchmarking reference for GEO visibility strategy.",
         "relevance": 5
       },
       {
-        "title": "Who Gets Cited? A Game-Theoretic Approach to Generative Engine Optimization",
-        "url": "https://arxiv.org/abs/2612.00972",
-        "source": "arXiv",
-        "summary": "This academic paper applies game-theoretic modeling to analyze which content gets cited by generative engines, offering a research-based framework for understanding citation competition in AI search. Enterprise GEO strategists can use this to inform content differentiation decisions.",
+        "title": "AI Search: 47 Brands Lost Visibility, 7 Industries Changed Leaders",
+        "url": "https://everything-pr.com/ai-search-brand-mentions-study",
+        "source": "web search",
+        "summary": "A study of AI search brand mentions found that 47 brands lost visibility and leadership shifted in 7 industries, highlighting the competitive volatility of AI answer surfaces for enterprise brands.",
+        "relevance": 5
+      },
+      {
+        "title": "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce",
+        "url": "https://arxiv.org/pdf/2511.20867",
+        "source": "web search",
+        "summary": "An academic paper introducing a testbed specifically designed to evaluate generative engine optimization strategies in e-commerce contexts, providing a research framework relevant to enterprise content teams targeting AI answer surfaces.",
         "relevance": 4
       },
       {
-        "title": "GEO Best Practices for 2026 - Firebrand",
-        "url": "https://www.firebrand.marketing/2025/12/geo-best-practices-2026/",
-        "source": "Firebrand",
-        "summary": "A practitioner-oriented guide to generative engine optimization best practices compiled for 2026, covering content and structural approaches for improving brand presence in AI-generated answers. Useful as a reference checklist for enterprise GEO program builds.",
+        "title": "Position: Generative Engine Optimization Creates Underexamined Risks, Governance Must Target Concentration, Disclosure, and Academic Blind Spots",
+        "url": "https://arxiv.org/pdf/2606.12439",
+        "source": "web search",
+        "summary": "An academic position paper argues that GEO introduces underexamined risks around market concentration and disclosure, calling for governance frameworks \u2014 a signal that regulatory and ethical dimensions of GEO are entering mainstream research debate.",
         "relevance": 4
       },
       {
-        "title": "Google AI Mode Tests Time Stamping Queries",
-        "url": "https://www.seroundtable.com/google-ai-mode-time-stamping-42748.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google is testing a feature that displays a timestamp showing when a user submitted a query in AI Mode results. This interface change signals ongoing iteration of AI Mode's UX and could affect how content freshness is perceived by users in AI-answer surfaces.",
-        "relevance": 3
+        "title": "AI Citation Latency Benchmarks: How Long After Publish Before LLMs Cite You",
+        "url": "https://geodocs.dev/reference/ai-citation-latency-benchmarks",
+        "source": "web search",
+        "summary": "A reference resource benchmarking the lag time between content publication and LLM citation, directly relevant to enterprise teams planning content cadence for AI search visibility.",
+        "relevance": 4
       },
       {
-        "title": "South Korean Startup Pioneers Generative Engine Optimization as AI Search Reshapes How Brands Reach Global Audiences",
-        "url": "https://www.streetinsider.com/GetNews/South+Korean+Startup+Pioneers+%E2%80%98Generative+Engine+Optimization%E2%80%99+as+AI+Search+Reshapes+How+Brands+Reach+Global+Audiences/26319059.html",
-        "source": "StreetInsider",
-        "summary": "A South Korean startup is positioning itself as an early mover in GEO services, framing the discipline around helping brands maintain reach as AI search displaces traditional organic results globally. Signals growing commercial ecosystem around GEO and competitive landscape awareness for enterprise teams.",
-        "relevance": 3
+        "title": "Google December 2026 Core Update: 4 Checks for SEO Teams",
+        "url": "https://news.designrush.com/google-ai-overviews-link-selection-agency-audit-checklist",
+        "source": "web search",
+        "summary": "A checklist-oriented resource covering four areas SEO teams should audit in response to the Google December 2026 core update, with a focus on AI Overviews link selection.",
+        "relevance": 4
       }
     ]
   }
