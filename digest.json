@@ -1,66 +1,38 @@
 {
-  "date": "2026-12-20",
-  "generated_at": "2026-12-20T09:41:06.479830+00:00",
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T11:01:50.179632+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "2 Core Updates, A Rank Check Wall and GA4s AI Report",
-        "url": "https://www.searchenginejournal.com/seo-pulse-two-core-updates-rank-check-wall-ga4-ai-report/602061/",
-        "source": "Search Engine Journal",
-        "summary": "Google's December core update finished on Dec. 18 with a January core update already announced, while a sign-in page is blocking some rank checks and AI search click data is now surfacing in GA4 reports.",
+        "title": "Google Confirms: Far Fewer People Click Through To See The Source",
+        "url": "https://www.seroundtable.com/google-far-fewer-people-click-through-to-see-the-source-42804.html",
+        "source": "Search Engine Roundtable",
+        "summary": "Google published a blog post acknowledging that far fewer people click through to source websites due to AI search features, and stated that the existing contract between Google and publishers is breaking. The post was notably deleted after generating significant online backlash.",
         "relevance": 5
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "European Parliament ditches Google for French search firm over privacy concerns",
-        "url": "https://www.politico.eu/article/european-parliament-ditches-google-for-french-search-engine/",
-        "source": "Hacker News",
-        "summary": "The European Parliament has switched away from Google Search in favour of a French search engine, citing privacy concerns \u2014 a move with potential implications for search market share and enterprise SEO channel diversification in Europe.",
-        "relevance": 3
+        "title": "Google Cloud Tells Sites To Publish Markdown and llms.txt For AI Bots",
+        "url": "https://www.searchenginejournal.com/google-cloud-markdown-llms-txt-ai-crawlers/602331/",
+        "source": "Search Engine Journal",
+        "summary": "Google Cloud is recommending that sites publish Markdown-formatted pages and an llms.txt file to aid AI crawlers, though Google acknowledges there is currently no public evidence that Markdown formatting changes how often AI answers cite those pages.",
+        "relevance": 4
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini and Google AI",
-        "url": "https://llmpulse.ai/data-studies/top-cited-domains",
-        "source": "web search",
-        "summary": "A data study tracking which domains receive the most citations across major AI answer surfaces including ChatGPT, Perplexity, Gemini, and Google AI, offering a benchmarking reference for GEO visibility strategy.",
+        "title": "Google admits AI search is hurting website clicks, deletes blog post after online uproar",
+        "url": "https://www.storyboard18.com/digital/google-cloud-blog-deleted-after-admitting-ai-search-cuts-traffic-ws-l-117172.htm",
+        "source": "Storyboard18",
+        "summary": "Google deleted a Cloud blog post after it publicly acknowledged that AI search features are reducing click-through traffic to websites, triggering significant industry reaction. This story provides additional context on the removal of the admission and its implications for publishers.",
         "relevance": 5
       },
       {
-        "title": "AI Search: 47 Brands Lost Visibility, 7 Industries Changed Leaders",
-        "url": "https://everything-pr.com/ai-search-brand-mentions-study",
-        "source": "web search",
-        "summary": "A study of AI search brand mentions found that 47 brands lost visibility and leadership shifted in 7 industries, highlighting the competitive volatility of AI answer surfaces for enterprise brands.",
-        "relevance": 5
-      },
-      {
-        "title": "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce",
-        "url": "https://arxiv.org/pdf/2511.20867",
-        "source": "web search",
-        "summary": "An academic paper introducing a testbed specifically designed to evaluate generative engine optimization strategies in e-commerce contexts, providing a research framework relevant to enterprise content teams targeting AI answer surfaces.",
-        "relevance": 4
-      },
-      {
-        "title": "Position: Generative Engine Optimization Creates Underexamined Risks, Governance Must Target Concentration, Disclosure, and Academic Blind Spots",
-        "url": "https://arxiv.org/pdf/2606.12439",
-        "source": "web search",
-        "summary": "An academic position paper argues that GEO introduces underexamined risks around market concentration and disclosure, calling for governance frameworks \u2014 a signal that regulatory and ethical dimensions of GEO are entering mainstream research debate.",
-        "relevance": 4
-      },
-      {
-        "title": "AI Citation Latency Benchmarks: How Long After Publish Before LLMs Cite You",
-        "url": "https://geodocs.dev/reference/ai-citation-latency-benchmarks",
-        "source": "web search",
-        "summary": "A reference resource benchmarking the lag time between content publication and LLM citation, directly relevant to enterprise teams planning content cadence for AI search visibility.",
-        "relevance": 4
-      },
-      {
-        "title": "Google December 2026 Core Update: 4 Checks for SEO Teams",
-        "url": "https://news.designrush.com/google-ai-overviews-link-selection-agency-audit-checklist",
-        "source": "web search",
-        "summary": "A checklist-oriented resource covering four areas SEO teams should audit in response to the Google December 2026 core update, with a focus on AI Overviews link selection.",
+        "title": "Google Cloud Urges Markdown For AI Bots Despite Google Search Skepticism",
+        "url": "https://dataconomy.com/2026/12/21/google-cloud-urges-markdown-for-ai-bots-despite-google",
+        "source": "Dataconomy",
+        "summary": "Google Cloud is pushing site owners to adopt Markdown formatting for AI bot consumption, even as the Google Search team has expressed skepticism about whether such formatting meaningfully improves AI citation rates. The tension between the two Google teams is noted as a key point of interest for practitioners.",
         "relevance": 4
       }
     ]
