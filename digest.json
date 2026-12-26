@@ -1,74 +1,74 @@
 {
-  "date": "2026-12-25",
-  "generated_at": "2026-12-25T10:58:30.143066+00:00",
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:30:24.957186+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "Google Search Console MCP Server To Be Taken Down",
-        "url": "https://www.seroundtable.com/google-search-console-mcp-going-away-42854.html",
+        "title": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features",
+        "url": "https://www.seroundtable.com/video-12-25-2026-42849.html",
         "source": "Search Engine Roundtable",
-        "summary": "Google's John Mueller confirmed the Search Console MCP server will be taken down, noting it is not an official MCP server. Enterprise SEOs relying on any MCP-based Search Console integrations should be aware this unofficial server will be removed.",
+        "summary": "Google deleted a blog post that admitted fewer people click through from AI search, raising questions about its contract with the web. The recap also covers confusing markdown behavior in Google search results.",
         "relevance": 4
       },
       {
-        "title": "Mueller's Worry About A New Affiliate Site: Single-Prompt Pages",
-        "url": "https://www.searchenginejournal.com/asked-about-backlinks-googles-mueller-points-to-page-value-tools/603001/",
-        "source": "Search Engine Journal",
-        "summary": "A Google Search Advocate expressed concern that a new affiliate site contains many single-prompt AI-generated pages that add little value to the web, leaving Google little reason to index them. This signals Google's continued focus on indexation quality over quantity, directly relevant to scaled content programs.",
-        "relevance": 4
-      },
-      {
-        "title": "Google Ads In AI Overviews With More Detailed Ad Descriptions",
-        "url": "https://www.seroundtable.com/google-ai-overviews-detailed-ad-descriptions-42843.html",
+        "title": "Daily Search Forum Recap: December 25, 2026",
+        "url": "https://www.seroundtable.com/recap-12-25-2026-42858.html",
         "source": "Search Engine Roundtable",
-        "summary": "Google is testing more detailed ad descriptions and bullet-point summaries within AI Overviews ad placements, potentially as part of an Intentional Discovery ads experiment. Enterprise teams managing organic and paid strategy within AI Overviews should monitor how this ad format affects organic snippet visibility.",
+        "summary": "Google announced the Search Console MCP will be taken down, as reported in this daily forum recap. John Mueller marked his 19th consecutive year working on Christmas to assist with Search ranking and SEO questions.",
         "relevance": 3
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "AI Visibility Without Sentiment Is Missing The Critical Metric - Findings From 46,621 Datapoints",
-        "url": "https://www.searchenginejournal.com/ai-visibility-without-sentiment-is-missing-the-critical-metric/600083/",
+        "title": "All SEOs Want For Christmas - 6 More Things From Google",
+        "url": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
         "source": "Search Engine Journal",
-        "summary": "A study of 46,621 brand assessments across four AI engines found that brands with near-identical AI visibility scores can differ significantly in sentiment, caveats, and recommendation rates. This finding is directly actionable for enterprise GEO measurement frameworks that currently track only mention frequency.",
-        "relevance": 5
-      },
-      {
-        "title": "An Agent Tried To Book A Call On My Website And Found 5 Problems No Human Would See",
-        "url": "https://www.searchenginejournal.com/an-agent-tried-to-book-a-call-on-my-website-and-found-5-problems-no-human-would-see/602355/",
-        "source": "Search Engine Journal",
-        "summary": "The article argues that agent-readiness checklists only measure what a site publishes, while actual task-based testing reveals whether a customer's AI agent can successfully complete actions on your site. This is particularly relevant for travel and enterprise sites where agentic booking flows are an emerging channel.",
-        "relevance": 4
-      },
-      {
-        "title": "Google Research Uses Tuples To Evaluate Sources In AI Answers",
-        "url": "https://www.searchenginejournal.com/google-research-uses-tuples-to-evaluate-sources-in-ai-answers/602992/",
-        "source": "Search Engine Journal",
-        "summary": "Google researchers are using tuples to examine how a website's relationships with other entities can affect the trustworthiness of AI search answers. Understanding this evaluation method is actionable for enterprise teams building authority signals for AI answer surfaces.",
-        "relevance": 4
+        "summary": "Search Engine Journal outlines an SEO wish list for Google, including items such as gift tags on AI clicks and expanded search result pages. A prior Thanksgiving wish from the list was reportedly fulfilled within a week.",
+        "relevance": 3
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Google Admits AI Search Is Making Far Fewer People Visit Websites",
+        "title": "Google admits AI search is making far fewer people visit websites",
         "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-        "source": "The Verge via Hacker News",
-        "summary": "Google has acknowledged that AI-powered search is resulting in far fewer users clicking through to websites. This admission is a critical data point for enterprise SEO teams building the business case for GEO investment alongside traditional organic traffic strategies.",
+        "source": "Hacker News",
+        "summary": "Google acknowledged that AI search is resulting in far fewer people clicking through to websites, a direct confirmation of reduced organic referral traffic from AI-generated answers. This story aligns with the separately reported deleted Google blog post on the same topic.",
         "relevance": 5
       },
       {
-        "title": "OpenAI On How ChatGPT Search Ranks Web Results With Personalization",
-        "url": "https://www.seroundtable.com/openai-chatgpt-search-ranks-web-results-42844.html",
-        "source": "Search Engine Roundtable",
-        "summary": "OpenAI published an official document titled ChatGPT search recommendation, ranking, and personalization, detailing how ChatGPT search ranks web results and how the Memory feature can affect which searches ChatGPT runs. This is the first official ranking factor documentation from OpenAI and is directly actionable for GEO strategy.",
-        "relevance": 5
-      },
-      {
-        "title": "OpenAI Explains How ChatGPT Search Ranks Web Results",
-        "url": "https://www.searchenginejournal.com/openai-explains-how-chatgpt-search-ranks-web-results/603007/",
-        "source": "Search Engine Journal",
-        "summary": "OpenAI's help documentation names relevance, recency, and intent as ranking factors in ChatGPT search results and explains how the Memory feature can alter the searches ChatGPT conducts on a user's behalf. This SEJ coverage adds editorial context to the primary OpenAI source for practitioners building GEO content frameworks.",
+        "title": "December GEO Roundup: Shanghai's 20 Compliance Rules and Google's New AI Click Data",
+        "url": "https://news.aibase.com/flash/265616447565945292",
+        "source": "web search",
+        "summary": "This December GEO roundup covers Shanghai's 20 compliance rules relevant to AI search and new data from Google on AI click behavior. Both developments have direct implications for brands managing AI search visibility and GEO strategy.",
         "relevance": 4
+      },
+      {
+        "title": "8 AI search trends that will shape SEO in 2027",
+        "url": "https://searchengineland.com/ai-search-trends-shape-seo-504887",
+        "source": "web search",
+        "summary": "Search Engine Land outlines eight AI search trends expected to influence SEO strategy heading into 2027. The piece is relevant for enterprise teams planning GEO and AI-answer surface optimization roadmaps.",
+        "relevance": 4
+      },
+      {
+        "title": "Position: Generative Engine Optimization Creates Underexamined Risks, Governance Must Target Concentration, Disclosure, and Academic Blind Spots",
+        "url": "https://arxiv.org/pdf/2606.12439",
+        "source": "web search",
+        "summary": "An academic paper argues that generative engine optimization introduces underexamined risks around market concentration and disclosure, calling for governance frameworks to address these gaps. This is directly relevant to enterprise GEO practitioners navigating AI visibility strategy responsibly.",
+        "relevance": 4
+      },
+      {
+        "title": "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce",
+        "url": "https://arxiv.org/pdf/2511.20867",
+        "source": "web search",
+        "summary": "This research paper introduces a testbed specifically designed to evaluate generative engine optimization techniques in e-commerce contexts. It provides a structured framework that could inform GEO experimentation for travel and retail-adjacent enterprise verticals.",
+        "relevance": 3
+      },
+      {
+        "title": "AI Citation Latency Benchmarks: How Long After Publish Before LLMs Cite You",
+        "url": "https://geodocs.dev/reference/ai-citation-latency-benchmarks",
+        "source": "web search",
+        "summary": "This reference document benchmarks how long it takes for large language models to begin citing newly published content after it goes live. Understanding citation latency is directly actionable for enterprise content teams optimizing publishing cadence for AI-answer surface visibility.",
+        "relevance": 3
       }
     ]
   }
