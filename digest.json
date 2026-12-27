@@ -1,73 +1,50 @@
 {
-  "date": "2026-12-26",
-  "generated_at": "2026-12-26T10:30:24.957186+00:00",
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:38:59.376289+00:00",
   "categories": {
-    "Technical SEO": [
-      {
-        "title": "Search News Buzz Video Recap: Google's Broken Contract With The Web, AI Visibility Abuse, New AI Ad Formats & Christmas Spirit Search Features",
-        "url": "https://www.seroundtable.com/video-12-25-2026-42849.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google deleted a blog post that admitted fewer people click through from AI search, raising questions about its contract with the web. The recap also covers confusing markdown behavior in Google search results.",
-        "relevance": 4
-      },
-      {
-        "title": "Daily Search Forum Recap: December 25, 2026",
-        "url": "https://www.seroundtable.com/recap-12-25-2026-42858.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google announced the Search Console MCP will be taken down, as reported in this daily forum recap. John Mueller marked his 19th consecutive year working on Christmas to assist with Search ranking and SEO questions.",
-        "relevance": 3
-      }
-    ],
-    "Digital Marketing / Martech": [
-      {
-        "title": "All SEOs Want For Christmas - 6 More Things From Google",
-        "url": "https://www.searchenginejournal.com/google-christmas-wish-list-2026/602044/",
-        "source": "Search Engine Journal",
-        "summary": "Search Engine Journal outlines an SEO wish list for Google, including items such as gift tags on AI clicks and expanded search result pages. A prior Thanksgiving wish from the list was reportedly fulfilled within a week.",
-        "relevance": 3
-      }
-    ],
+    "Technical SEO": [],
+    "Digital Marketing / Martech": [],
     "AI Search / GEO": [
       {
-        "title": "Google admits AI search is making far fewer people visit websites",
-        "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
-        "source": "Hacker News",
-        "summary": "Google acknowledged that AI search is resulting in far fewer people clicking through to websites, a direct confirmation of reduced organic referral traffic from AI-generated answers. This story aligns with the separately reported deleted Google blog post on the same topic.",
+        "title": "OpenAI Names Three ChatGPT Search Ranking Factors \u2014 Authority Isn't Listed",
+        "url": "https://ppc.land/openai-names-three-chatgpt-search-ranking-factors-authority-isnt-listed/",
+        "source": "web search",
+        "summary": "OpenAI has disclosed three ranking factors that determine visibility in ChatGPT search, and domain authority is notably absent from the list. This is directly actionable for GEO practitioners rethinking how to optimize content for AI-answer surfaces.",
         "relevance": 5
-      },
-      {
-        "title": "December GEO Roundup: Shanghai's 20 Compliance Rules and Google's New AI Click Data",
-        "url": "https://news.aibase.com/flash/265616447565945292",
-        "source": "web search",
-        "summary": "This December GEO roundup covers Shanghai's 20 compliance rules relevant to AI search and new data from Google on AI click behavior. Both developments have direct implications for brands managing AI search visibility and GEO strategy.",
-        "relevance": 4
-      },
-      {
-        "title": "8 AI search trends that will shape SEO in 2027",
-        "url": "https://searchengineland.com/ai-search-trends-shape-seo-504887",
-        "source": "web search",
-        "summary": "Search Engine Land outlines eight AI search trends expected to influence SEO strategy heading into 2027. The piece is relevant for enterprise teams planning GEO and AI-answer surface optimization roadmaps.",
-        "relevance": 4
-      },
-      {
-        "title": "Position: Generative Engine Optimization Creates Underexamined Risks, Governance Must Target Concentration, Disclosure, and Academic Blind Spots",
-        "url": "https://arxiv.org/pdf/2606.12439",
-        "source": "web search",
-        "summary": "An academic paper argues that generative engine optimization introduces underexamined risks around market concentration and disclosure, calling for governance frameworks to address these gaps. This is directly relevant to enterprise GEO practitioners navigating AI visibility strategy responsibly.",
-        "relevance": 4
-      },
-      {
-        "title": "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce",
-        "url": "https://arxiv.org/pdf/2511.20867",
-        "source": "web search",
-        "summary": "This research paper introduces a testbed specifically designed to evaluate generative engine optimization techniques in e-commerce contexts. It provides a structured framework that could inform GEO experimentation for travel and retail-adjacent enterprise verticals.",
-        "relevance": 3
       },
       {
         "title": "AI Citation Latency Benchmarks: How Long After Publish Before LLMs Cite You",
         "url": "https://geodocs.dev/reference/ai-citation-latency-benchmarks",
         "source": "web search",
-        "summary": "This reference document benchmarks how long it takes for large language models to begin citing newly published content after it goes live. Understanding citation latency is directly actionable for enterprise content teams optimizing publishing cadence for AI-answer surface visibility.",
+        "summary": "This reference document benchmarks the time lag between content publication and when large language models begin citing that content. Understanding citation latency is a practical concern for enterprise teams trying to accelerate AI search visibility.",
+        "relevance": 4
+      },
+      {
+        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini and Google AI",
+        "url": "https://llmpulse.ai/data-studies/top-cited-domains",
+        "source": "web search",
+        "summary": "LLMPulse has published a data study identifying which domains are most frequently cited across major AI search platforms including ChatGPT, Perplexity, Gemini, and Google AI. The comparative dataset is useful for benchmarking enterprise domain authority within AI-answer surfaces.",
+        "relevance": 4
+      },
+      {
+        "title": "South Korean Startup Pioneers Generative Engine Optimization as AI Search Reshapes How Brands Reach Global Audiences",
+        "url": "https://www.streetinsider.com/GetNews/South+Korean+Startup+Pioneers+%E2%80%98Generative+Engine+Optimization%E2%80%99+as+AI+Search+Reshapes+How+Brands+Reach+Global+Audiences/26319059.html",
+        "source": "web search",
+        "summary": "A South Korean startup is positioning itself as a GEO specialist as AI search continues to change how brands gain visibility with global audiences. The story signals growing commercial infrastructure forming around generative engine optimization as a distinct discipline.",
+        "relevance": 3
+      },
+      {
+        "title": "Search and Deep Research LLM Leaderboard December 2026",
+        "url": "https://benchlm.ai/leaderboards/search",
+        "source": "web search",
+        "summary": "BenchLM has published its December 2026 leaderboard ranking LLMs specifically on search and deep research capabilities. Knowing which models lead in search contexts helps GEO teams prioritize which AI platforms to optimize content visibility for.",
+        "relevance": 3
+      },
+      {
+        "title": "Generative Engine Optimization Emerges as the Holiday Season's Fastest-Growing Service",
+        "url": "https://www.industrytimesnewyork.com/article/944005949-generative-engine-optimization-emerges-as-the-holiday-season-s-fastest-growing-service",
+        "source": "web search",
+        "summary": "GEO is reported as the fastest-growing agency service offering during the current holiday season, reflecting accelerating enterprise adoption. The trend is relevant context for teams building internal business cases for GEO investment.",
         "relevance": 3
       }
     ]
