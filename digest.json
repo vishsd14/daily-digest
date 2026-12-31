@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-30T11:06:15.648783+00:00",
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:26:40.339828+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "Google: A Lot Of Weird / Questionable Stuff Is Hosted On Github Domain",
-        "url": "https://www.seroundtable.com/google-weird-questionable-github-42871.html",
+        "title": "Google On Reverting A Site Move A Year Later: It's With Risk",
+        "url": "https://www.seroundtable.com/google-reverting-site-move-42862.html",
         "source": "Search Engine Roundtable",
-        "summary": "Google's John Mueller warned that hosting content on a GitHub domain may cause Google to be more cautious about crawling it, and that sitemap files hosted there might not be used or even read. This has direct implications for teams using GitHub Pages for any SEO-relevant content or sitemaps.",
+        "summary": "Google's John Mueller addressed a Reddit question about moving back to an original domain name after a year-long site migration, confirming it does not violate Google policy but does carry risks. This is directly relevant to enterprise teams managing domain consolidations or rebrands.",
         "relevance": 4
       },
       {
-        "title": "Google Publisher Center Updates To Pricing & Access, Paywall & Contributions & CTAs",
-        "url": "https://www.seroundtable.com/google-publisher-center-updates-42847.html",
-        "source": "Search Engine Roundtable",
-        "summary": "Google updated its Publisher Center help documentation just before Christmas, covering changes to pricing and access limitations, paywall and contribution monetization features, and CTA modifications. Enterprise publishers managing content monetization alongside organic visibility should review the revised documentation.",
-        "relevance": 3
+        "title": "Google Explains Two Factors That Can Help Boost SEO",
+        "url": "https://www.searchenginejournal.com/google-explains-two-factors-that-can-help-boost-seo/603222/",
+        "source": "Search Engine Journal",
+        "summary": "Google responded to an SEO question offering insight into what factors matter when competing for high-difficulty keyword phrases. The guidance is applicable to enterprise SEO teams targeting competitive verticals like travel and automotive.",
+        "relevance": 4
       },
       {
-        "title": "Google AI Mode Tests Location Tags On Product Images",
-        "url": "https://www.seroundtable.com/google-ai-mode-location-tags-on-product-images-42799.html",
+        "title": "LaBonne's Markets: How About Them Apples",
+        "url": "https://www.seroundtable.com/apples-labonnes-markets-google-seo-42859.html",
         "source": "Search Engine Roundtable",
-        "summary": "Google is testing location tags on product images within AI Mode sponsored results, displaying store proximity in miles, mirroring a feature already present in standard search results. This signals increasing integration of local inventory and proximity signals into AI-driven search surfaces.",
+        "snippet": "",
+        "summary": "A supermarket website that an SEO helped rank at the top of Google results for a highly generic term has maintained that ranking nearly two months later, illustrating how aggressive on-page and technical optimisation can compete for broad head terms.",
         "relevance": 3
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "AI Visibility Is The New Vanity Metric - How To Prove Revenue Instead",
-        "url": "https://www.searchenginejournal.com/ai-visibility-is-the-new-vanity-metric-how-to-prove-revenue-instead/601662/",
-        "source": "Search Engine Journal",
-        "summary": "The article challenges teams to move beyond tracking AI search visibility as a standalone metric and instead connect it to revenue outcomes, using the example of a customer discovering a brand via AI search and then converting through a Google Business Profile call. This attribution gap is a pressing measurement challenge for enterprise SEO and GEO practitioners.",
-        "relevance": 5
-      },
-      {
-        "title": "AI traffic attribution: How to measure what analytics miss",
-        "url": "https://blog.hubspot.com/marketing/ai-traffic-attribution",
-        "source": "HubSpot Marketing",
-        "summary": "The piece addresses how standard analytics platforms fail to capture traffic and conversions originating from AI-driven search surfaces, a growing blind spot for enterprise teams running GEO programs. It frames the measurement gap as a core strategic problem rather than a reporting inconvenience.",
+        "title": "How to measure ChatGPT referral traffic in HubSpot",
+        "url": "https://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic",
+        "source": "HubSpot Marketing Blog",
+        "summary": "This article covers methods for tracking referral traffic originating from ChatGPT within HubSpot, a measurement gap that is increasingly relevant as AI search surfaces send users to brand sites. Enterprise teams building GEO reporting frameworks will find this directly applicable.",
         "relevance": 4
       },
       {
-        "title": "Google Confirms Gemini Code Theft And Anti-Distillation Sampling",
-        "url": "https://www.searchenginejournal.com/google-confirms-gemini-code-theft-and-anti-distillation-sampling/603156/",
+        "title": "Model Context Protocol: How it connects AI to your CRM",
+        "url": "https://blog.hubspot.com/marketing/model-context-protocol",
+        "source": "HubSpot Marketing Blog",
+        "summary": "The article explains how Model Context Protocol enables AI systems to connect with CRM platforms, with implications for how AI agents retrieve and surface brand data. This intersects with GEO strategy for teams considering structured data pipelines into AI tools.",
+        "relevance": 3
+      },
+      {
+        "title": "Top 10 Digital Marketing Trends For 2027: 8 Forecasts Tested Against The Evidence",
+        "url": "https://www.searchenginejournal.com/the-top-10-digital-marketing-trends-for-2027/601647/",
         "source": "Search Engine Journal",
-        "summary": "Google has confirmed that its Gemini AI model code was stolen and describes anti-distillation sampling measures it is deploying to prevent unauthorized replication of its AI capabilities. This development is relevant for enterprise teams tracking Google AI infrastructure integrity and its downstream effects on search product stability.",
+        "summary": "Search Engine Journal evaluates eight major 2027 digital marketing forecasts against available evidence, identifying the trends most supported by data. Useful for enterprise planning cycles covering AI search, content, and channel diversification.",
         "relevance": 3
       }
     ],
     "AI Search / GEO": [
       {
-        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini & Google AI",
+        "title": "The 10 most-read SEO and AI search stories of 2026",
+        "url": "https://searchengineland.com/most-read-seo-ai-search-stories-2026-504659",
+        "source": "Search Engine Land",
+        "summary": "Search Engine Land compiled the ten most-read stories covering SEO and AI search developments across 2026, providing a consolidated view of the year's highest-impact topics. Useful for identifying which AI search shifts drew the most practitioner attention.",
+        "relevance": 4
+      },
+      {
+        "title": "You Update Your Business Name In ChatGPT Once Every 60 Days",
+        "url": "https://www.seroundtable.com/chatgpt-business-name-60-days-42803.html",
+        "source": "Search Engine Roundtable",
+        "summary": "OpenAI's help documentation clarifies that business names in the ChatGPT Business Hub can only be updated once every 60 days, and the new name must be related to the original. Enterprise teams managing brand presence in ChatGPT should factor this restriction into any rebranding or GEO update workflows.",
+        "relevance": 4
+      },
+      {
+        "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini and Google AI",
         "url": "https://llmpulse.ai/data-studies/top-cited-domains",
         "source": "LLM Pulse",
-        "snippet": "",
-        "summary": "This data study identifies which domains are most frequently cited by major AI answer engines including ChatGPT, Perplexity, Gemini, and Google AI, offering a benchmarking reference for GEO practitioners seeking to understand citation authority across platforms.",
+        "summary": "This data study identifies which domains are most frequently cited by major AI answer platforms including ChatGPT, Perplexity, Gemini, and Google AI. Benchmarking your domain against top-cited competitors is a core GEO measurement activity for enterprise teams.",
         "relevance": 5
       },
       {
         "title": "AI Citation Latency Benchmarks: How Long After Publish Before LLMs Cite You",
         "url": "https://geodocs.dev/reference/ai-citation-latency-benchmarks",
         "source": "GEO Docs",
-        "summary": "This reference benchmarks the time lag between content publication and when large language models begin citing that content, a critical variable for enterprise content teams trying to optimize publishing cadence for AI answer surface visibility.",
+        "summary": "This reference piece benchmarks the lag time between content publication and when large language models begin citing that content in AI-generated answers. Understanding citation latency is directly actionable for content teams planning GEO-focused publishing cadences.",
+        "relevance": 5
+      },
+      {
+        "title": "Google Search Console generativeAi API: exact curl, limits, live data",
+        "url": "https://askadia.ai/guides/google-search-console-generative-ai-api",
+        "source": "Askadia",
+        "summary": "This technical guide covers how to access Google Search Console's generativeAi API endpoint, including exact curl commands and data limits. Directly actionable for enterprise technical SEO teams monitoring AI-generated search appearance data programmatically.",
         "relevance": 5
       },
       {
         "title": "Search and Deep Research LLM Leaderboard (December 2026)",
         "url": "https://benchlm.ai/leaderboards/search",
         "source": "BenchLM",
-        "summary": "A December 2026 leaderboard ranking LLMs specifically on search and deep research performance, providing a comparative reference for enterprise teams deciding which AI platforms to prioritize in their GEO strategies.",
+        "summary": "A ranked leaderboard of large language models evaluated specifically on search and deep research tasks as of December 2026. Relevant for GEO practitioners assessing which AI engines to prioritise for citation and visibility optimisation efforts.",
         "relevance": 4
-      },
-      {
-        "title": "Top 20 Most Cited Domains by LLMs (325K Prompts, 2026)",
-        "url": "https://citeaura.com/blog/top-domains-cited-by-llms",
-        "source": "CiteAura",
-        "summary": "Drawing on a dataset of 325,000 prompts, this study identifies the 20 domains most frequently cited by LLMs in 2026, giving enterprise SEO and GEO teams a data-backed view of which content sources AI models treat as authoritative references.",
-        "relevance": 4
-      },
-      {
-        "title": "Is Generative Engine Optimisation set to Eclipse SEO?",
-        "url": "https://aimagazine.com/news/geo-set-to-eclipse-seo-in-2026",
-        "source": "AI Magazine",
-        "summary": "The article examines whether generative engine optimisation is on a trajectory to surpass traditional SEO as AI-powered search reshapes how brands gain discoverability. This is a strategic framing piece relevant to enterprise teams building the business case for GEO investment alongside existing SEO programs.",
-        "relevance": 3
-      },
-      {
-        "title": "3 ChatGPT Rank Factors, $14M SPAM Risk: DesignRush SEO Roundup",
-        "url": "https://news.designrush.com/seo-news-update-recap-chatgpt-ranking-factors-site-reputation-ai-answers",
-        "source": "DesignRush",
-        "summary": "This roundup covers identified ChatGPT ranking factors alongside a reported spam-related financial risk figure, touching on site reputation signals and their role in AI answer surfaces. Enterprise SEO teams managing brand safety and AI visibility will find the intersection of spam risk and AI citation signals directly relevant.",
-        "relevance": 3
       }
     ]
   }
