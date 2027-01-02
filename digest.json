@@ -1,29 +1,22 @@
 {
-  "date": "2027-01-01",
-  "generated_at": "2027-01-01T11:39:40.177617+00:00",
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T10:43:42.624960+00:00",
   "categories": {
     "Technical SEO": [
       {
-        "title": "Google's John Mueller On Removing AI Content From Your Web Site",
-        "url": "https://www.seroundtable.com/google-ai-content-removal-42875.html",
+        "title": "Search News Buzz Video Recap: New Year Edition: Tools For SEO, AI Content Removal, LinkedIn Hit, SEO, PPC, Google, ChatGPT & More",
+        "url": "https://www.seroundtable.com/video-01-01-2027-42882.html",
         "source": "Search Engine Roundtable",
-        "summary": "John Mueller from Google provided advice on removing AI-generated content from websites, responding to a case where a site had posted over 100,000 AI-generated pages and then began removing them. This is directly actionable guidance for enterprise sites that may have scaled AI content production.",
+        "summary": "Google's John Mueller discussed using tools to get ahead of affiliate-content problems and explained how to properly remove AI content. The recap also covers reverting certain SEO decisions and touches on broader Google and ChatGPT developments.",
         "relevance": 4
-      },
-      {
-        "title": "ChatGPT Showing Google's AI Referrer URLs In Search Results",
-        "url": "https://www.seroundtable.com/chatgpt-google-ai-url-42877.html",
-        "source": "Search Engine Roundtable",
-        "summary": "OpenAI appears to be replicating Google's new AI referrer URL format currently shown only in UK search results, surfacing these in ChatGPT search results. This may indicate OpenAI is continuing to pull from Google Search results, with implications for how referral traffic is tracked across AI-powered search surfaces.",
-        "relevance": 3
       }
     ],
     "Digital Marketing / Martech": [
       {
-        "title": "Top Google Ads Updates Of 2026 You Need To Revisit For 2027",
-        "url": "https://www.searchenginejournal.com/top-google-ads-updates-of-2026-you-need-to-revisit-for-2027/602039/",
+        "title": "5 SEO Highlights and 5 Lowlights To Remember From 2026",
+        "url": "https://www.searchenginejournal.com/seo-highlights-and-lowlights-2026/602276/",
         "source": "Search Engine Journal",
-        "summary": "A review of the most significant Google Ads changes in 2026 that affected how live campaigns bid, spend, and match, with attention to new controls relevant heading into 2027. Useful for enterprise teams managing paid and organic strategy in tandem.",
+        "summary": "Search Engine Journal rounds up the five biggest SEO wins and five biggest disappointments of 2026, touching on developments ranging from AI citations for instructional content to notable ranking anomalies. Useful as a year-in-review benchmark for enterprise SEO planning.",
         "relevance": 3
       }
     ],
@@ -32,44 +25,36 @@
         "title": "8 AI search trends that will shape SEO in 2027",
         "url": "https://searchengineland.com/ai-search-trends-shape-seo-504887",
         "source": "Search Engine Land",
-        "summary": "Search Engine Land outlines eight AI search trends expected to influence SEO strategy in 2027, covering the evolving landscape of AI-driven search visibility. A high-authority source for forward-looking GEO and enterprise SEO planning.",
-        "relevance": 5
+        "summary": "Search Engine Land outlines eight AI search trends expected to define the SEO landscape in 2027, making it a forward-looking reference for teams building GEO and AI-answer-surface strategies. No snippet was available, so details are limited to what the title conveys.",
+        "relevance": 4
       },
       {
-        "title": "SEO 2026: 8 Google and AI Updates Driving Search in 2027",
-        "url": "https://news.designrush.com/seo-2026-year-in-review-ai-mode-zero-click-core-updates",
-        "source": "DesignRush",
-        "summary": "A year-in-review covering eight Google and AI updates from 2026 with direct implications for search strategy in 2027, including AI Mode and zero-click trends. Relevant for enterprise SEO teams assessing algorithm and AI-surface shifts.",
+        "title": "AI Citation Latency Benchmarks: How Long After Publish Before LLMs Cite You",
+        "url": "https://geodocs.dev/reference/ai-citation-latency-benchmarks",
+        "source": "GEO Docs",
+        "summary": "This reference page focuses on benchmarking how much time elapses between content publication and the point at which large language models begin citing it, a directly actionable metric for GEO practitioners. No snippet was available, so details are limited to what the title conveys.",
         "relevance": 4
       },
       {
         "title": "Top Cited Domains Across ChatGPT, Perplexity, Gemini and Google AI",
         "url": "https://llmpulse.ai/data-studies/top-cited-domains",
         "source": "LLM Pulse",
-        "summary": "A data study identifying which domains are most frequently cited across major AI search platforms including ChatGPT, Perplexity, Gemini, and Google AI. Directly actionable for enterprise teams building GEO strategies aimed at increasing brand citation in AI answer surfaces.",
-        "relevance": 5
-      },
-      {
-        "title": "AI Citation Latency Benchmarks: How Long After Publish Before LLMs Cite You",
-        "url": "https://geodocs.dev/reference/ai-citation-latency-benchmarks",
-        "source": "GEO Docs",
-        "summary": "This reference benchmarks the time lag between content publication and when large language models begin citing that content. A practical data point for enterprise content teams optimizing publishing cadence for AI search visibility.",
-        "relevance": 5
-      },
-      {
-        "title": "Rising Generative Engine Optimization (GEO) Trends for 2027 That You Need to See",
-        "url": "https://www.seo.com/blog/geo-trends/",
-        "source": "SEO.com",
-        "summary": "An overview of emerging GEO trends expected to gain traction in 2027, covering how brands can adapt content and optimization strategies for generative AI search engines. Relevant for enterprise SEO teams developing AI-answer surface strategies.",
+        "summary": "This data study tracks which domains receive the most citations from major AI search platforms including ChatGPT, Perplexity, Gemini, and Google AI. Enterprise SEO teams can use this to benchmark brand visibility across AI-answer surfaces.",
         "relevance": 4
       },
       {
-        "title": "E-GEO: A Testbed for Generative Engine Optimization in E-Commerce",
-        "url": "https://arxiv.org/pdf/2511.20867",
-        "source": "arXiv",
-        "snippet": "",
-        "summary": "An academic paper introducing a testbed specifically designed to evaluate Generative Engine Optimization techniques within e-commerce contexts. Offers a research-backed framework applicable to enterprise verticals including travel and retail.",
-        "relevance": 4
+        "title": "Generative Engine Optimization in 2026",
+        "url": "https://content-na1.emarketer.com/generative-engine-optimization-2026",
+        "source": "eMarketer",
+        "summary": "eMarketer covers the state of generative engine optimization as of 2026, offering research and marketing trend data relevant to teams building GEO strategies. No snippet was available, so details are limited to what the title conveys.",
+        "relevance": 3
+      },
+      {
+        "title": "Search and Deep Research LLM Leaderboard (December 2026)",
+        "url": "https://benchlm.ai/leaderboards/search",
+        "source": "BenchLM",
+        "summary": "This leaderboard ranks large language models specifically on search and deep research tasks as of December 2026, providing a useful reference for understanding which AI engines are most capable and likely to dominate AI-answer surfaces. No snippet was available, so details are limited to what the title conveys.",
+        "relevance": 3
       }
     ]
   }
